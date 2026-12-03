@@ -2,7 +2,7 @@
 const building=window.BUILDING,$=id=>document.getElementById(id),nodes=new Map(building.nodes.map(n=>[n.id,n]));
 let floor=1,route=null,scale=1,showGraph=false;
 const places=building.nodes.filter(n=>['room','poi'].includes(n.kind));
-const normalize=v=>v.trim().toLowerCase().replace(/^9[-–\s]/,'');
+const normalize=v=>v.trim().toLowerCase().replace(/^9[-–\s]/,'').replace(/(\d)a$/,'$1а');
 for(const n of places){const o=document.createElement('option');o.value=n.kind==='room'?n.id:n.label;o.label=`${n.label} · ${n.floor} этаж`;$('places').append(o);}
 for(const s of building.sources){const p=document.createElement('p'),a=document.createElement('a');a.href=s.url;a.textContent=s.label;a.target='_blank';a.rel='noopener';p.append(a,document.createTextNode(' — '+s.supports));$('sources').append(p);}
 const pending=document.createElement('ul');for(const n of building.pendingRooms){const li=document.createElement('li');li.textContent=(n.id?`9-${n.id}: `:`${n.floor} этаж: `)+n.reason;pending.append(li);}$('sources').append(pending);
@@ -17,7 +17,8 @@ function render(){
  if(route)for(let i=1;i<route.path.length;i++){const a=nodes.get(route.path[i-1]),b=nodes.get(route.path[i]);if(a.floor===floor&&b.floor===floor){const attrs={x1:a.x,y1:a.y,x2:b.x,y2:b.y,'stroke-linecap':'round'};map.append(svg('line',{...attrs,stroke:'white','stroke-width':14}));map.append(svg('line',{...attrs,stroke:'#0867c5','stroke-width':8}));}}
  for(const n of ns){if(n.kind==='corridor')continue;const selectable=places.includes(n),g=svg('g',{class:'point',...(selectable?{tabindex:0,role:'button','aria-label':n.label}:{})});g.append(svg('title',{},n.label));
  if(selectable){if(n.rect){g.append(svg('rect',{x:n.rect.x,y:n.rect.y,width:n.rect.width,height:n.rect.height,class:'hit-zone'}));}else{g.append(svg('circle',{cx:n.x,cy:n.y,r:23,class:'hit-zone'}));}}
- if(n.kind==='stairs'&&route?.path.includes(n.id)){g.append(svg('circle',{cx:n.x,cy:n.y,r:18,fill:'#0867c5',stroke:'white','stroke-width':3}));const t=svg('text',{x:n.x,y:n.y+6,'text-anchor':'middle'},'↕');t.style.fill='white';g.append(t);}
+ if(floor===1&&n.kind==='stairs'&&route?.path.includes(n.id)){const shape=plan.shapes.find(s=>s.kind==='stairs'&&s.nodeId===n.id);if(shape)g.append(drawStair(shape,true));}
+ if(floor!==1&&n.kind==='stairs'&&route?.path.includes(n.id)){g.append(svg('circle',{cx:n.x,cy:n.y,r:18,fill:'#0867c5',stroke:'white','stroke-width':3}));const t=svg('text',{x:n.x,y:n.y+6,'text-anchor':'middle'},'↕');t.style.fill='white';g.append(t);}
  if(selectable){const choose=()=>{$($('pick').value).value=n.kind==='room'?n.id:n.label;calculate();};g.onclick=choose;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose();}};}
  map.append(g);
  }
@@ -36,3 +37,5 @@ $('plus').onclick=()=>{scale=Math.min(3,scale+.25);render();};$('minus').onclick
 // Map shortcuts use stable IDs, without interpreting main-building labels.
 for(const id of ['hall-4','cloakroom','passes','sber-atm','dining','museum']){const n=nodes.get(id),b=document.createElement('button');b.type='button';b.textContent=n.label;b.onclick=()=>{$('to').value=n.label;calculate();floor=n.floor;render();};$('quick-places').append(b);}
 calculate();
+
+window.Navigation9={rooms:new Set(places.filter(n=>n.kind==='room').map(n=>n.id)),setRoute(a,b){$('from').value=a;$('to').value=b;calculate();}};

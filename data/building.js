@@ -31,21 +31,12 @@ window.BUILDING = {
           "kind": "corridor"
         },
         {
-          "x": 526,
-          "y": 805,
-          "width": 40,
-          "height": 137,
+          "x": 536,
+          "y": 798,
+          "width": 22,
+          "height": 144,
           "label": "",
           "kind": "corridor"
-        },
-        {
-          "x": 470,
-          "y": 800,
-          "width": 66,
-          "height": 33,
-          "label": "128",
-          "kind": "room",
-          "nodeId": "128"
         },
         {
           "x": 470,
@@ -57,56 +48,11 @@ window.BUILDING = {
           "nodeId": "130"
         },
         {
-          "x": 1411,
-          "y": 645,
-          "width": 124,
-          "height": 247,
-          "label": "101",
-          "kind": "room",
-          "nodeId": "101"
-        },
-        {
-          "x": 470,
-          "y": 835,
-          "width": 66,
-          "height": 75,
-          "label": "126",
-          "kind": "room",
-          "nodeId": "126"
-        },
-        {
-          "x": 558,
-          "y": 874,
-          "width": 64,
-          "height": 44,
-          "label": "115",
-          "kind": "room",
-          "nodeId": "115"
-        },
-        {
-          "x": 558,
-          "y": 833,
-          "width": 64,
-          "height": 37,
-          "label": "117",
-          "kind": "room",
-          "nodeId": "117"
-        },
-        {
-          "x": 626,
-          "y": 866,
-          "width": 104,
-          "height": 52,
-          "label": "113",
-          "kind": "room",
-          "nodeId": "113"
-        },
-        {
-          "x": 721.0,
+          "x": 762,
           "y": 850,
-          "width": 90.5,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "М",
           "kind": "toilet",
           "nodeId": "wc-west-1"
         },
@@ -120,51 +66,6 @@ window.BUILDING = {
           "nodeId": "111"
         },
         {
-          "x": 1135,
-          "y": 850,
-          "width": 105.0,
-          "height": 66,
-          "label": "109",
-          "kind": "room",
-          "nodeId": "109"
-        },
-        {
-          "x": 1244.0,
-          "y": 850,
-          "width": 113.0,
-          "height": 66,
-          "label": "105",
-          "kind": "room",
-          "nodeId": "105"
-        },
-        {
-          "x": 474,
-          "y": 967,
-          "width": 101.5,
-          "height": 66,
-          "label": "122",
-          "kind": "room",
-          "nodeId": "122"
-        },
-        {
-          "x": 579.5,
-          "y": 967,
-          "width": 96.5,
-          "height": 66,
-          "label": "124",
-          "kind": "room",
-          "nodeId": "124"
-        },
-        {
-          "x": 680.0,
-          "y": 967,
-          "width": 79.5,
-          "height": 66,
-          "label": "118",
-          "kind": "room",
-          "nodeId": "118"
-        },
-        {
           "x": 763.5,
           "y": 967,
           "width": 111.5,
@@ -172,24 +73,6 @@ window.BUILDING = {
           "label": "114",
           "kind": "room",
           "nodeId": "114"
-        },
-        {
-          "x": 1135,
-          "y": 967,
-          "width": 97,
-          "height": 66,
-          "label": "110",
-          "kind": "room",
-          "nodeId": "110"
-        },
-        {
-          "x": 1306,
-          "y": 967,
-          "width": 117,
-          "height": 66,
-          "label": "104",
-          "kind": "room",
-          "nodeId": "104"
         },
         {
           "x": 879,
@@ -201,7 +84,7 @@ window.BUILDING = {
         },
         {
           "x": 570,
-          "y": 811,
+          "y": 801,
           "width": 36,
           "height": 30,
           "label": "",
@@ -275,9 +158,9 @@ window.BUILDING = {
           "y": 810,
           "width": 73,
           "height": 55,
-          "label": "ВТБ",
-          "kind": "service",
-          "nodeId": "vtb-atm"
+          "label": "001",
+          "kind": "room",
+          "nodeId": "001"
         },
         {
           "x": 1025,
@@ -314,6 +197,220 @@ window.BUILDING = {
           "label": "Вход",
           "kind": "entrance",
           "nodeId": "entrance"
+        },
+        {
+          "x": 1457,
+          "y": 892,
+          "width": 32,
+          "height": 28,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 546,
+          "y": 807,
+          "width": 24,
+          "height": 18,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 470,
+          "y": 800,
+          "width": 66,
+          "height": 33,
+          "label": "128",
+          "kind": "room",
+          "nodeId": "128"
+        },
+        {
+          "x": 470,
+          "y": 835,
+          "width": 66,
+          "height": 75,
+          "label": "126",
+          "kind": "room",
+          "nodeId": "126"
+        },
+        {
+          "x": 558,
+          "y": 833,
+          "width": 64,
+          "height": 37,
+          "label": "117",
+          "kind": "room",
+          "nodeId": "117"
+        },
+        {
+          "x": 1411,
+          "y": 645,
+          "width": 124,
+          "height": 247,
+          "label": "ЗАЛ",
+          "kind": "hall",
+          "nodeId": "hall-1"
+        },
+        {
+          "x": 558,
+          "y": 872,
+          "width": 52,
+          "height": 46,
+          "label": "115",
+          "kind": "room",
+          "nodeId": "115"
+        },
+        {
+          "x": 612,
+          "y": 872,
+          "width": 52,
+          "height": 46,
+          "label": "113",
+          "kind": "room",
+          "nodeId": "113"
+        },
+        {
+          "x": 666,
+          "y": 872,
+          "width": 52,
+          "height": 46,
+          "label": "111А",
+          "kind": "room",
+          "nodeId": "111а"
+        },
+        {
+          "x": 1135,
+          "y": 870,
+          "width": 52,
+          "height": 46,
+          "label": "109",
+          "kind": "room",
+          "nodeId": "109"
+        },
+        {
+          "x": 1263,
+          "y": 870,
+          "width": 52,
+          "height": 46,
+          "label": "105",
+          "kind": "room",
+          "nodeId": "105"
+        },
+        {
+          "x": 1319,
+          "y": 870,
+          "width": 52,
+          "height": 46,
+          "label": "103",
+          "kind": "room",
+          "nodeId": "103"
+        },
+        {
+          "x": 1199,
+          "y": 850,
+          "width": 52,
+          "height": 66,
+          "label": "Ж",
+          "kind": "toilet",
+          "nodeId": "wc-f-1"
+        },
+        {
+          "x": 474,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "122",
+          "kind": "room",
+          "nodeId": "122"
+        },
+        {
+          "x": 530,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "124",
+          "kind": "room",
+          "nodeId": "124"
+        },
+        {
+          "x": 586,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "120",
+          "kind": "room",
+          "nodeId": "120"
+        },
+        {
+          "x": 642,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "118",
+          "kind": "room",
+          "nodeId": "118"
+        },
+        {
+          "x": 698,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "116",
+          "kind": "room",
+          "nodeId": "116"
+        },
+        {
+          "x": 1135,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "112",
+          "kind": "room",
+          "nodeId": "112"
+        },
+        {
+          "x": 1191,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "110",
+          "kind": "room",
+          "nodeId": "110"
+        },
+        {
+          "x": 1247,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "108",
+          "kind": "room",
+          "nodeId": "108"
+        },
+        {
+          "x": 1303,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "106",
+          "kind": "room",
+          "nodeId": "106"
+        },
+        {
+          "x": 1359,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "104А",
+          "kind": "room",
+          "nodeId": "104а"
+        },
+        {
+          "x": 1415,
+          "y": 967,
+          "width": 52,
+          "height": 46,
+          "label": "104",
+          "kind": "room",
+          "nodeId": "104"
         }
       ],
       "source": "floor-1",
@@ -347,37 +444,28 @@ window.BUILDING = {
           "x": 427,
           "y": 629,
           "width": 72,
-          "height": 99.0,
+          "height": 99,
           "label": "226а",
           "kind": "room",
           "nodeId": "226а"
         },
         {
-          "x": 543,
-          "y": 605,
+          "x": 485,
+          "y": 543,
           "width": 72,
-          "height": 70.0,
+          "height": 70,
           "label": "226б",
           "kind": "room",
           "nodeId": "226б"
         },
         {
           "x": 543,
-          "y": 675.0,
+          "y": 675,
           "width": 72,
-          "height": 68.0,
+          "height": 68,
           "label": "226в",
           "kind": "room",
           "nodeId": "226в"
-        },
-        {
-          "x": 427,
-          "y": 735.25,
-          "width": 72,
-          "height": 92.75,
-          "label": "224",
-          "kind": "room",
-          "nodeId": "224"
         },
         {
           "x": 543,
@@ -398,16 +486,16 @@ window.BUILDING = {
           "nodeId": "201"
         },
         {
-          "x": 525,
+          "x": 545,
           "y": 784,
-          "width": 97.0,
+          "width": 97,
           "height": 66,
-          "label": "215",
+          "label": "213",
           "kind": "room",
-          "nodeId": "215"
+          "nodeId": "213"
         },
         {
-          "x": 626.0,
+          "x": 646,
           "y": 784,
           "width": 99.5,
           "height": 66,
@@ -416,11 +504,11 @@ window.BUILDING = {
           "nodeId": "211"
         },
         {
-          "x": 729.5,
+          "x": 749,
           "y": 784,
-          "width": 69.0,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "М",
           "kind": "toilet",
           "nodeId": "wc-west-2"
         },
@@ -443,27 +531,27 @@ window.BUILDING = {
           "nodeId": "207"
         },
         {
-          "x": 1198.5,
+          "x": 1204,
           "y": 784,
-          "width": 59.5,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "Ж",
           "kind": "toilet",
           "nodeId": "wc-east-2"
         },
         {
-          "x": 1262.0,
+          "x": 1262,
           "y": 784,
-          "width": 67.0,
+          "width": 67,
           "height": 66,
           "label": "205",
           "kind": "room",
           "nodeId": "205"
         },
         {
-          "x": 1333.0,
+          "x": 1333,
           "y": 784,
-          "width": 82.0,
+          "width": 82,
           "height": 66,
           "label": "203",
           "kind": "room",
@@ -472,43 +560,52 @@ window.BUILDING = {
         {
           "x": 454,
           "y": 901,
-          "width": 86.0,
+          "width": 55,
           "height": 66,
           "label": "222",
           "kind": "room",
           "nodeId": "222"
         },
         {
-          "x": 544.0,
+          "x": 514,
           "y": 901,
-          "width": 85.0,
+          "width": 55,
+          "height": 66,
+          "label": "220",
+          "kind": "room",
+          "nodeId": "220"
+        },
+        {
+          "x": 574,
+          "y": 901,
+          "width": 55,
           "height": 66,
           "label": "218",
           "kind": "room",
           "nodeId": "218"
         },
         {
-          "x": 633.0,
+          "x": 633,
           "y": 901,
-          "width": 88.0,
+          "width": 88,
           "height": 66,
           "label": "216",
           "kind": "room",
           "nodeId": "216"
         },
         {
-          "x": 725.0,
+          "x": 725,
           "y": 901,
-          "width": 81.0,
+          "width": 81,
           "height": 66,
           "label": "214",
           "kind": "room",
           "nodeId": "214"
         },
         {
-          "x": 810.0,
+          "x": 810,
           "y": 901,
-          "width": 65.0,
+          "width": 65,
           "height": 66,
           "label": "212",
           "kind": "room",
@@ -533,27 +630,27 @@ window.BUILDING = {
           "nodeId": "208"
         },
         {
-          "x": 1266.0,
+          "x": 1266,
           "y": 901,
-          "width": 73.0,
+          "width": 73,
           "height": 66,
           "label": "206",
           "kind": "room",
           "nodeId": "206"
         },
         {
-          "x": 1343.0,
+          "x": 1343,
           "y": 901,
-          "width": 79.0,
+          "width": 79,
           "height": 66,
           "label": "204",
           "kind": "room",
           "nodeId": "204"
         },
         {
-          "x": 1426.0,
+          "x": 1426,
           "y": 901,
-          "width": 85.0,
+          "width": 85,
           "height": 66,
           "label": "202",
           "kind": "room",
@@ -568,8 +665,8 @@ window.BUILDING = {
           "kind": "corridor"
         },
         {
-          "x": 553,
-          "y": 735,
+          "x": 545,
+          "y": 628,
           "width": 36,
           "height": 30,
           "label": "",
@@ -595,7 +692,7 @@ window.BUILDING = {
           "nodeId": "sD2"
         },
         {
-          "x": 1497,
+          "x": 1517,
           "y": 922,
           "width": 36,
           "height": 30,
@@ -617,6 +714,22 @@ window.BUILDING = {
           "y": 800,
           "width": 44,
           "height": 76,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 541,
+          "y": 634,
+          "width": 4,
+          "height": 18,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 1513,
+          "y": 854,
+          "width": 41,
+          "height": 68,
           "label": "",
           "kind": "corridor"
         }
@@ -652,16 +765,16 @@ window.BUILDING = {
           "x": 422,
           "y": 604,
           "width": 72,
-          "height": 70.0,
+          "height": 70,
           "label": "330",
           "kind": "room",
           "nodeId": "330"
         },
         {
           "x": 422,
-          "y": 674.0,
+          "y": 674,
           "width": 72,
-          "height": 75.0,
+          "height": 75,
           "label": "328",
           "kind": "room",
           "nodeId": "328"
@@ -670,16 +783,16 @@ window.BUILDING = {
           "x": 538,
           "y": 604,
           "width": 72,
-          "height": 70.0,
+          "height": 70,
           "label": "323",
           "kind": "room",
           "nodeId": "323"
         },
         {
           "x": 538,
-          "y": 674.0,
+          "y": 674,
           "width": 72,
-          "height": 68.5,
+          "height": 51,
           "label": "321",
           "kind": "room",
           "nodeId": "321"
@@ -703,52 +816,52 @@ window.BUILDING = {
           "nodeId": "319"
         },
         {
-          "x": 514,
+          "x": 540,
           "y": 793,
-          "width": 97.5,
+          "width": 62,
           "height": 66,
           "label": "317",
           "kind": "room",
           "nodeId": "317"
         },
         {
-          "x": 615.5,
+          "x": 672,
           "y": 793,
-          "width": 100.0,
+          "width": 62,
           "height": 66,
           "label": "313",
           "kind": "room",
           "nodeId": "313"
         },
         {
-          "x": 719.5,
+          "x": 739,
           "y": 793,
-          "width": 119.5,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "М",
           "kind": "toilet",
           "nodeId": "wc-west-3"
         },
         {
           "x": 1135,
           "y": 793,
-          "width": 65.0,
+          "width": 65,
           "height": 66,
           "label": "309",
           "kind": "room",
           "nodeId": "309"
         },
         {
-          "x": 1204.0,
+          "x": 1210,
           "y": 793,
-          "width": 64.0,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "Ж",
           "kind": "toilet",
           "nodeId": "wc-east-3"
         },
         {
-          "x": 1272.0,
+          "x": 1272,
           "y": 793,
           "width": 71.5,
           "height": 66,
@@ -759,16 +872,16 @@ window.BUILDING = {
         {
           "x": 1347.5,
           "y": 793,
-          "width": 91.5,
+          "width": 60,
           "height": 66,
           "label": "305",
           "kind": "room",
           "nodeId": "305"
         },
         {
-          "x": 1443.0,
+          "x": 1476.5,
           "y": 793,
-          "width": 95.0,
+          "width": 60,
           "height": 66,
           "label": "301",
           "kind": "room",
@@ -777,14 +890,14 @@ window.BUILDING = {
         {
           "x": 427,
           "y": 910,
-          "width": 74.0,
+          "width": 74,
           "height": 66,
           "label": "324",
           "kind": "room",
           "nodeId": "324"
         },
         {
-          "x": 505.0,
+          "x": 505,
           "y": 910,
           "width": 66.5,
           "height": 66,
@@ -795,7 +908,7 @@ window.BUILDING = {
         {
           "x": 575.5,
           "y": 910,
-          "width": 76.0,
+          "width": 76,
           "height": 66,
           "label": "320",
           "kind": "room",
@@ -804,7 +917,7 @@ window.BUILDING = {
         {
           "x": 655.5,
           "y": 910,
-          "width": 88.0,
+          "width": 88,
           "height": 66,
           "label": "318",
           "kind": "room",
@@ -813,52 +926,52 @@ window.BUILDING = {
         {
           "x": 747.5,
           "y": 910,
-          "width": 121.5,
+          "width": 58.75,
           "height": 66,
           "label": "316",
           "kind": "room",
           "nodeId": "316"
         },
         {
-          "x": 1135,
+          "x": 1199,
           "y": 910,
-          "width": 60.5,
+          "width": 60,
           "height": 66,
           "label": "310",
           "kind": "room",
           "nodeId": "310"
         },
         {
-          "x": 1199.5,
+          "x": 1263,
           "y": 910,
-          "width": 67.0,
+          "width": 60,
           "height": 66,
           "label": "308",
           "kind": "room",
           "nodeId": "308"
         },
         {
-          "x": 1270.5,
+          "x": 1327,
           "y": 910,
-          "width": 71.5,
+          "width": 60,
           "height": 66,
           "label": "306",
           "kind": "room",
           "nodeId": "306"
         },
         {
-          "x": 1346.0,
+          "x": 1391,
           "y": 910,
-          "width": 77.0,
+          "width": 60,
           "height": 66,
           "label": "304",
           "kind": "room",
           "nodeId": "304"
         },
         {
-          "x": 1427.0,
+          "x": 1455,
           "y": 910,
-          "width": 80.0,
+          "width": 60,
           "height": 66,
           "label": "302",
           "kind": "room",
@@ -874,7 +987,7 @@ window.BUILDING = {
         },
         {
           "x": 548,
-          "y": 735,
+          "y": 728,
           "width": 36,
           "height": 30,
           "label": "",
@@ -900,7 +1013,7 @@ window.BUILDING = {
           "nodeId": "sD3"
         },
         {
-          "x": 1497,
+          "x": 1521,
           "y": 931,
           "width": 36,
           "height": 30,
@@ -939,18 +1052,87 @@ window.BUILDING = {
           "y": 692,
           "width": 95,
           "height": 50,
-          "label": "20",
+          "label": "22",
           "kind": "service",
-          "nodeId": "20"
+          "nodeId": "22"
         },
         {
           "x": 1019,
           "y": 640,
           "width": 76,
           "height": 50,
-          "label": "22а",
+          "label": "22",
           "kind": "service",
-          "nodeId": "22а"
+          "nodeId": "22-right"
+        },
+        {
+          "x": 606,
+          "y": 793,
+          "width": 62,
+          "height": 66,
+          "label": "315",
+          "kind": "room",
+          "nodeId": "315"
+        },
+        {
+          "x": 795,
+          "y": 793,
+          "width": 80,
+          "height": 66,
+          "label": "311",
+          "kind": "room",
+          "nodeId": "311"
+        },
+        {
+          "x": 810.25,
+          "y": 910,
+          "width": 58.75,
+          "height": 66,
+          "label": "314",
+          "kind": "room",
+          "nodeId": "314"
+        },
+        {
+          "x": 1412,
+          "y": 793,
+          "width": 60,
+          "height": 66,
+          "label": "303",
+          "kind": "room",
+          "nodeId": "303"
+        },
+        {
+          "x": 1135,
+          "y": 910,
+          "width": 60,
+          "height": 66,
+          "label": "312",
+          "kind": "room",
+          "nodeId": "312"
+        },
+        {
+          "x": 536,
+          "y": 817,
+          "width": 4,
+          "height": 18,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 536,
+          "y": 734,
+          "width": 12,
+          "height": 18,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 1518,
+          "y": 863,
+          "width": 40,
+          "height": 68,
+          "label": "",
+          "kind": "corridor"
         }
       ],
       "source": "floor-3",
@@ -974,9 +1156,9 @@ window.BUILDING = {
         },
         {
           "x": 484,
-          "y": 643,
+          "y": 631,
           "width": 40,
-          "height": 250,
+          "height": 262,
           "label": "",
           "kind": "corridor"
         },
@@ -990,8 +1172,8 @@ window.BUILDING = {
           "nodeId": "426"
         },
         {
-          "x": 526,
-          "y": 637,
+          "x": 468,
+          "y": 532.5,
           "width": 72,
           "height": 98.5,
           "label": "428",
@@ -1026,9 +1208,9 @@ window.BUILDING = {
           "nodeId": "401"
         },
         {
-          "x": 496,
+          "x": 528,
           "y": 801,
-          "width": 76.5,
+          "width": 44.5,
           "height": 66,
           "label": "415",
           "kind": "room",
@@ -1044,38 +1226,38 @@ window.BUILDING = {
           "nodeId": "413"
         },
         {
-          "x": 651.0,
+          "x": 651,
           "y": 801,
-          "width": 70.0,
+          "width": 70,
           "height": 66,
           "label": "413а",
           "kind": "room",
           "nodeId": "413а"
         },
         {
-          "x": 725.0,
+          "x": 732,
           "y": 801,
-          "width": 107.0,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "М",
           "kind": "toilet",
           "nodeId": "wc-west-4"
         },
         {
           "x": 1135,
           "y": 801,
-          "width": 67.0,
+          "width": 67,
           "height": 66,
           "label": "407а",
           "kind": "room",
           "nodeId": "407а"
         },
         {
-          "x": 1206.0,
+          "x": 1209,
           "y": 801,
-          "width": 73.5,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "Ж",
           "kind": "toilet",
           "nodeId": "wc-east-4"
         },
@@ -1089,9 +1271,9 @@ window.BUILDING = {
           "nodeId": "407"
         },
         {
-          "x": 1376.0,
+          "x": 1376,
           "y": 801,
-          "width": 87.0,
+          "width": 62,
           "height": 66,
           "label": "403",
           "kind": "room",
@@ -1109,25 +1291,25 @@ window.BUILDING = {
         {
           "x": 499.5,
           "y": 918,
-          "width": 92.0,
+          "width": 71,
           "height": 66,
           "label": "420",
           "kind": "room",
           "nodeId": "420"
         },
         {
-          "x": 595.5,
+          "x": 651.5,
           "y": 918,
-          "width": 136.5,
+          "width": 71,
           "height": 66,
           "label": "416",
           "kind": "room",
           "nodeId": "416"
         },
         {
-          "x": 761,
+          "x": 803.5,
           "y": 918,
-          "width": 114,
+          "width": 71,
           "height": 66,
           "label": "412",
           "kind": "room",
@@ -1136,14 +1318,14 @@ window.BUILDING = {
         {
           "x": 1135,
           "y": 918,
-          "width": 56.0,
+          "width": 56,
           "height": 66,
           "label": "410",
           "kind": "room",
           "nodeId": "410"
         },
         {
-          "x": 1195.0,
+          "x": 1195,
           "y": 918,
           "width": 73.5,
           "height": 66,
@@ -1161,9 +1343,9 @@ window.BUILDING = {
           "nodeId": "406"
         },
         {
-          "x": 1356.0,
+          "x": 1356,
           "y": 918,
-          "width": 84.0,
+          "width": 84,
           "height": 66,
           "label": "404",
           "kind": "room",
@@ -1205,7 +1387,7 @@ window.BUILDING = {
           "nodeId": "sD4"
         },
         {
-          "x": 1497,
+          "x": 1520,
           "y": 939,
           "width": 36,
           "height": 30,
@@ -1239,6 +1421,66 @@ window.BUILDING = {
           "kind": "stairs",
           "label": "",
           "nodeId": "sF4"
+        },
+        {
+          "x": 788,
+          "y": 785,
+          "width": 87,
+          "height": 82,
+          "label": "Зам. кафедры Волкова Е. М.",
+          "kind": "room",
+          "nodeId": "volkova-office-4"
+        },
+        {
+          "x": 575.5,
+          "y": 918,
+          "width": 71,
+          "height": 66,
+          "label": "418",
+          "kind": "room",
+          "nodeId": "418"
+        },
+        {
+          "x": 727.5,
+          "y": 918,
+          "width": 71,
+          "height": 66,
+          "label": "414",
+          "kind": "room",
+          "nodeId": "414"
+        },
+        {
+          "x": 1444,
+          "y": 918,
+          "width": 70,
+          "height": 66,
+          "label": "402",
+          "kind": "room",
+          "nodeId": "402"
+        },
+        {
+          "x": 524,
+          "y": 741,
+          "width": 12,
+          "height": 18,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 1518,
+          "y": 871,
+          "width": 39,
+          "height": 68,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 1494,
+          "y": 843,
+          "width": 20,
+          "height": 28,
+          "label": "",
+          "kind": "corridor"
         }
       ],
       "source": "floor-4",
@@ -1262,9 +1504,9 @@ window.BUILDING = {
         },
         {
           "x": 467,
-          "y": 641,
+          "y": 629,
           "width": 40,
-          "height": 259,
+          "height": 271,
           "label": "",
           "kind": "corridor"
         },
@@ -1278,10 +1520,10 @@ window.BUILDING = {
           "nodeId": "528"
         },
         {
-          "x": 509,
-          "y": 634,
+          "x": 451,
+          "y": 526,
           "width": 72,
-          "height": 103.0,
+          "height": 103,
           "label": "530",
           "kind": "room",
           "nodeId": "530"
@@ -1305,29 +1547,29 @@ window.BUILDING = {
           "nodeId": "519"
         },
         {
-          "x": 473,
+          "x": 511,
           "y": 808,
-          "width": 104.0,
+          "width": 58,
           "height": 66,
           "label": "517",
           "kind": "room",
           "nodeId": "517"
         },
         {
-          "x": 581.0,
+          "x": 635,
           "y": 808,
-          "width": 113.5,
+          "width": 58,
           "height": 66,
           "label": "513",
           "kind": "room",
           "nodeId": "513"
         },
         {
-          "x": 698.5,
+          "x": 725,
           "y": 808,
-          "width": 83.0,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "М",
           "kind": "toilet",
           "nodeId": "wc-west-5"
         },
@@ -1343,18 +1585,18 @@ window.BUILDING = {
         {
           "x": 1135,
           "y": 808,
-          "width": 70.0,
+          "width": 70,
           "height": 66,
           "label": "509",
           "kind": "room",
           "nodeId": "509"
         },
         {
-          "x": 1209.0,
+          "x": 1214,
           "y": 808,
-          "width": 67.5,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "Ж",
           "kind": "toilet",
           "nodeId": "wc-east-5"
         },
@@ -1366,24 +1608,6 @@ window.BUILDING = {
           "label": "507",
           "kind": "room",
           "nodeId": "507"
-        },
-        {
-          "x": 1363.0,
-          "y": 808,
-          "width": 67.5,
-          "height": 66,
-          "label": "505",
-          "kind": "room",
-          "nodeId": "505"
-        },
-        {
-          "x": 1434.5,
-          "y": 808,
-          "width": 63.0,
-          "height": 66,
-          "label": "503",
-          "kind": "room",
-          "nodeId": "503"
         },
         {
           "x": 1501.5,
@@ -1406,7 +1630,7 @@ window.BUILDING = {
         {
           "x": 472.5,
           "y": 925,
-          "width": 96.0,
+          "width": 96,
           "height": 66,
           "label": "522",
           "kind": "room",
@@ -1422,54 +1646,36 @@ window.BUILDING = {
           "nodeId": "518"
         },
         {
-          "x": 696.0,
+          "x": 1199,
           "y": 925,
-          "width": 86.0,
-          "height": 66,
-          "label": "516",
-          "kind": "room",
-          "nodeId": "516"
-        },
-        {
-          "x": 786.0,
-          "y": 925,
-          "width": 89.0,
-          "height": 66,
-          "label": "514",
-          "kind": "room",
-          "nodeId": "514"
-        },
-        {
-          "x": 1135,
-          "y": 925,
-          "width": 68.5,
+          "width": 60,
           "height": 66,
           "label": "510",
           "kind": "room",
           "nodeId": "510"
         },
         {
-          "x": 1207.5,
+          "x": 1263,
           "y": 925,
-          "width": 73.5,
+          "width": 60,
           "height": 66,
           "label": "508",
           "kind": "room",
           "nodeId": "508"
         },
         {
-          "x": 1285.0,
+          "x": 1327,
           "y": 925,
-          "width": 73.5,
+          "width": 60,
           "height": 66,
           "label": "506",
           "kind": "room",
           "nodeId": "506"
         },
         {
-          "x": 1362.5,
+          "x": 1391,
           "y": 925,
-          "width": 81.5,
+          "width": 60,
           "height": 66,
           "label": "504",
           "kind": "room",
@@ -1511,7 +1717,7 @@ window.BUILDING = {
           "nodeId": "sD5"
         },
         {
-          "x": 1497,
+          "x": 1521,
           "y": 946,
           "width": 36,
           "height": 30,
@@ -1544,6 +1750,49 @@ window.BUILDING = {
           "kind": "stairs",
           "label": "",
           "nodeId": "sF5"
+        },
+        {
+          "x": 573,
+          "y": 808,
+          "width": 58,
+          "height": 66,
+          "label": "515",
+          "kind": "room",
+          "nodeId": "515"
+        },
+        {
+          "x": 1135,
+          "y": 925,
+          "width": 60,
+          "height": 66,
+          "label": "512",
+          "kind": "room",
+          "nodeId": "512"
+        },
+        {
+          "x": 1455,
+          "y": 925,
+          "width": 60,
+          "height": 66,
+          "label": "502",
+          "kind": "room",
+          "nodeId": "502"
+        },
+        {
+          "x": 507,
+          "y": 741,
+          "width": 12,
+          "height": 18,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 1518,
+          "y": 878,
+          "width": 40,
+          "height": 68,
+          "label": "",
+          "kind": "corridor"
         }
       ],
       "source": "floor-5",
@@ -1567,9 +1816,9 @@ window.BUILDING = {
         },
         {
           "x": 450,
-          "y": 644,
+          "y": 632,
           "width": 40,
-          "height": 265,
+          "height": 277,
           "label": "",
           "kind": "corridor"
         },
@@ -1583,10 +1832,10 @@ window.BUILDING = {
           "nodeId": "624"
         },
         {
-          "x": 492,
-          "y": 636,
+          "x": 434,
+          "y": 530,
           "width": 72,
-          "height": 102.0,
+          "height": 102,
           "label": "626",
           "kind": "room",
           "nodeId": "626"
@@ -1619,9 +1868,9 @@ window.BUILDING = {
           "nodeId": "601"
         },
         {
-          "x": 452,
+          "x": 494,
           "y": 817,
-          "width": 81.5,
+          "width": 39.5,
           "height": 66,
           "label": "613",
           "kind": "room",
@@ -1637,7 +1886,7 @@ window.BUILDING = {
           "nodeId": "611"
         },
         {
-          "x": 619.0,
+          "x": 619,
           "y": 817,
           "width": 78.5,
           "height": 66,
@@ -1646,11 +1895,11 @@ window.BUILDING = {
           "nodeId": "611а"
         },
         {
-          "x": 701.5,
+          "x": 715,
           "y": 817,
-          "width": 69.0,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "М",
           "kind": "toilet",
           "nodeId": "wc-west-6"
         },
@@ -1666,25 +1915,25 @@ window.BUILDING = {
         {
           "x": 1135,
           "y": 817,
-          "width": 70.0,
+          "width": 70,
           "height": 66,
           "label": "607",
           "kind": "room",
           "nodeId": "607"
         },
         {
-          "x": 1209.0,
+          "x": 1216,
           "y": 817,
-          "width": 71.5,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "Ж",
           "kind": "toilet",
           "nodeId": "wc-east-6"
         },
         {
           "x": 1284.5,
           "y": 817,
-          "width": 80.0,
+          "width": 80,
           "height": 66,
           "label": "605",
           "kind": "room",
@@ -1711,34 +1960,34 @@ window.BUILDING = {
         {
           "x": 566,
           "y": 934,
-          "width": 118.0,
+          "width": 118,
           "height": 66,
           "label": "616",
           "kind": "room",
           "nodeId": "616"
         },
         {
-          "x": 688.0,
+          "x": 688,
           "y": 934,
-          "width": 118.0,
+          "width": 118,
           "height": 66,
-          "label": "614",
+          "label": "612",
           "kind": "room",
-          "nodeId": "614"
+          "nodeId": "612"
         },
         {
           "x": 1135,
           "y": 934,
-          "width": 67.5,
+          "width": 70,
           "height": 66,
           "label": "610",
           "kind": "room",
           "nodeId": "610"
         },
         {
-          "x": 1206.5,
+          "x": 1209,
           "y": 934,
-          "width": 77.5,
+          "width": 70,
           "height": 66,
           "label": "608",
           "kind": "room",
@@ -1780,13 +2029,64 @@ window.BUILDING = {
           "nodeId": "sD6"
         },
         {
-          "x": 1497,
+          "x": 1521,
           "y": 955,
           "width": 36,
           "height": 30,
           "label": "",
           "kind": "stairs",
           "nodeId": "sE6"
+        },
+        {
+          "x": 1283,
+          "y": 934,
+          "width": 70,
+          "height": 66,
+          "label": "606",
+          "kind": "room",
+          "nodeId": "606"
+        },
+        {
+          "x": 1357,
+          "y": 934,
+          "width": 70,
+          "height": 66,
+          "label": "604",
+          "kind": "room",
+          "nodeId": "604"
+        },
+        {
+          "x": 1431,
+          "y": 934,
+          "width": 70,
+          "height": 66,
+          "label": "602",
+          "kind": "room",
+          "nodeId": "602"
+        },
+        {
+          "x": 490,
+          "y": 741,
+          "width": 12,
+          "height": 18,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 1518,
+          "y": 887,
+          "width": 40,
+          "height": 68,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 1520,
+          "y": 859,
+          "width": 20,
+          "height": 28,
+          "label": "",
+          "kind": "corridor"
         }
       ],
       "source": "floor-6",
@@ -1801,18 +2101,18 @@ window.BUILDING = {
       ],
       "shapes": [
         {
-          "x": 367,
+          "x": 432,
           "y": 895,
-          "width": 1151,
+          "width": 1086,
           "height": 44,
           "label": "",
           "kind": "corridor"
         },
         {
           "x": 425,
-          "y": 593,
+          "y": 589,
           "width": 40,
-          "height": 324,
+          "height": 350,
           "label": "",
           "kind": "corridor"
         },
@@ -1826,10 +2126,10 @@ window.BUILDING = {
           "nodeId": "732"
         },
         {
-          "x": 467,
-          "y": 585,
+          "x": 409,
+          "y": 514,
           "width": 72,
-          "height": 75.0,
+          "height": 75,
           "label": "734",
           "kind": "room",
           "nodeId": "734"
@@ -1847,7 +2147,7 @@ window.BUILDING = {
           "x": 467,
           "y": 661.25,
           "width": 72,
-          "height": 87.25,
+          "height": 75.75,
           "label": "728",
           "kind": "room",
           "nodeId": "728"
@@ -1871,18 +2171,18 @@ window.BUILDING = {
           "nodeId": "717"
         },
         {
-          "x": 367,
-          "y": 825,
-          "width": 73.5,
-          "height": 66,
+          "x": 353,
+          "y": 853,
+          "width": 72,
+          "height": 42,
           "label": "724",
           "kind": "room",
           "nodeId": "724"
         },
         {
-          "x": 444.5,
+          "x": 469,
           "y": 825,
-          "width": 87.0,
+          "width": 62.5,
           "height": 66,
           "label": "715",
           "kind": "room",
@@ -1891,25 +2191,25 @@ window.BUILDING = {
         {
           "x": 535.5,
           "y": 825,
-          "width": 115.0,
+          "width": 115,
           "height": 66,
           "label": "713",
           "kind": "room",
           "nodeId": "713"
         },
         {
-          "x": 654.5,
+          "x": 687,
           "y": 825,
-          "width": 99.5,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "М",
           "kind": "toilet",
           "nodeId": "wc-west-7"
         },
         {
-          "x": 758.0,
+          "x": 758,
           "y": 825,
-          "width": 115.0,
+          "width": 115,
           "height": 66,
           "label": "711",
           "kind": "room",
@@ -1925,40 +2225,22 @@ window.BUILDING = {
           "nodeId": "709"
         },
         {
-          "x": 1219.5,
+          "x": 1228,
           "y": 825,
-          "width": 72.0,
+          "width": 52,
           "height": 66,
-          "label": "С/У",
+          "label": "Ж",
           "kind": "toilet",
           "nodeId": "wc-east-7"
         },
         {
           "x": 1295.5,
           "y": 825,
-          "width": 79.0,
+          "width": 79,
           "height": 66,
           "label": "707",
           "kind": "room",
           "nodeId": "707"
-        },
-        {
-          "x": 1378.5,
-          "y": 825,
-          "width": 72.5,
-          "height": 66,
-          "label": "705",
-          "kind": "room",
-          "nodeId": "705"
-        },
-        {
-          "x": 1455.0,
-          "y": 825,
-          "width": 65.5,
-          "height": 66,
-          "label": "703",
-          "kind": "room",
-          "nodeId": "703"
         },
         {
           "x": 1524.5,
@@ -1970,10 +2252,10 @@ window.BUILDING = {
           "nodeId": "701"
         },
         {
-          "x": 367,
-          "y": 942,
-          "width": 75.5,
-          "height": 66,
+          "x": 353,
+          "y": 899,
+          "width": 72,
+          "height": 42,
           "label": "722",
           "kind": "room",
           "nodeId": "722"
@@ -1981,23 +2263,23 @@ window.BUILDING = {
         {
           "x": 446.5,
           "y": 942,
-          "width": 99.5,
+          "width": 70,
           "height": 66,
           "label": "720",
           "kind": "room",
           "nodeId": "720"
         },
         {
-          "x": 550.0,
+          "x": 594.5,
           "y": 942,
-          "width": 116.0,
+          "width": 70,
           "height": 66,
           "label": "716",
           "kind": "room",
           "nodeId": "716"
         },
         {
-          "x": 670.0,
+          "x": 670,
           "y": 942,
           "width": 94.5,
           "height": 66,
@@ -2017,34 +2299,34 @@ window.BUILDING = {
         {
           "x": 1135,
           "y": 942,
-          "width": 75.0,
+          "width": 75,
           "height": 66,
           "label": "710",
           "kind": "room",
           "nodeId": "710"
         },
         {
-          "x": 1214.0,
+          "x": 1214,
           "y": 942,
-          "width": 77.0,
+          "width": 77,
           "height": 66,
           "label": "708",
           "kind": "room",
           "nodeId": "708"
         },
         {
-          "x": 1295.0,
+          "x": 1295,
           "y": 942,
-          "width": 79.0,
+          "width": 79,
           "height": 66,
           "label": "706",
           "kind": "room",
           "nodeId": "706"
         },
         {
-          "x": 1378.0,
+          "x": 1378,
           "y": 942,
-          "width": 81.0,
+          "width": 81,
           "height": 66,
           "label": "704",
           "kind": "room",
@@ -2060,7 +2342,7 @@ window.BUILDING = {
         },
         {
           "x": 477,
-          "y": 735,
+          "y": 741,
           "width": 36,
           "height": 30,
           "label": "",
@@ -2086,13 +2368,55 @@ window.BUILDING = {
           "nodeId": "sD7"
         },
         {
-          "x": 1497,
+          "x": 1528,
           "y": 963,
           "width": 36,
           "height": 30,
           "label": "",
           "kind": "stairs",
           "nodeId": "sE7"
+        },
+        {
+          "x": 520.5,
+          "y": 942,
+          "width": 70,
+          "height": 66,
+          "label": "718",
+          "kind": "room",
+          "nodeId": "718"
+        },
+        {
+          "x": 1463,
+          "y": 942,
+          "width": 59,
+          "height": 66,
+          "label": "702",
+          "kind": "room",
+          "nodeId": "702"
+        },
+        {
+          "x": 1518,
+          "y": 891,
+          "width": 48,
+          "height": 48,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 1523,
+          "y": 939,
+          "width": 43,
+          "height": 24,
+          "label": "",
+          "kind": "corridor"
+        },
+        {
+          "x": 465,
+          "y": 747,
+          "width": 12,
+          "height": 18,
+          "label": "",
+          "kind": "corridor"
         }
       ],
       "source": "floor-7",
@@ -2128,141 +2452,6 @@ window.BUILDING = {
       }
     },
     {
-      "id": "128",
-      "label": "Аудитория 9-128",
-      "floor": 1,
-      "x": 503.0,
-      "y": 816.5,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 470,
-        "y": 800,
-        "width": 66,
-        "height": 33,
-        "label": "128",
-        "kind": "room",
-        "nodeId": "128"
-      },
-      "door": {
-        "x": 503.0,
-        "y": 833,
-        "region": "main"
-      }
-    },
-    {
-      "id": "126",
-      "label": "Аудитория 9-126",
-      "floor": 1,
-      "x": 503.0,
-      "y": 872.5,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 470,
-        "y": 835,
-        "width": 66,
-        "height": 75,
-        "label": "126",
-        "kind": "room",
-        "nodeId": "126"
-      },
-      "door": {
-        "x": 503.0,
-        "y": 910,
-        "region": "main"
-      }
-    },
-    {
-      "id": "117",
-      "label": "Аудитория 9-117",
-      "floor": 1,
-      "x": 590.0,
-      "y": 851.5,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 558,
-        "y": 833,
-        "width": 64,
-        "height": 37,
-        "label": "117",
-        "kind": "room",
-        "nodeId": "117"
-      },
-      "door": {
-        "x": 590.0,
-        "y": 870,
-        "region": "main"
-      }
-    },
-    {
-      "id": "115",
-      "label": "Аудитория 9-115",
-      "floor": 1,
-      "x": 590.0,
-      "y": 896.0,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 558,
-        "y": 874,
-        "width": 64,
-        "height": 44,
-        "label": "115",
-        "kind": "room",
-        "nodeId": "115"
-      },
-      "door": {
-        "x": 590.0,
-        "y": 918,
-        "region": "main"
-      }
-    },
-    {
-      "id": "113",
-      "label": "Аудитория 9-113",
-      "floor": 1,
-      "x": 678.0,
-      "y": 892.0,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 626,
-        "y": 866,
-        "width": 104,
-        "height": 52,
-        "label": "113",
-        "kind": "room",
-        "nodeId": "113"
-      },
-      "door": {
-        "x": 678.0,
-        "y": 918,
-        "region": "main"
-      }
-    },
-    {
       "id": "111",
       "label": "Аудитория 9-111",
       "floor": 1,
@@ -2286,168 +2475,6 @@ window.BUILDING = {
       "door": {
         "x": 839,
         "y": 916,
-        "region": "main"
-      }
-    },
-    {
-      "id": "109",
-      "label": "Аудитория 9-109",
-      "floor": 1,
-      "x": 1170,
-      "y": 883,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 1135,
-        "y": 850,
-        "width": 105.0,
-        "height": 66,
-        "label": "109",
-        "kind": "room",
-        "nodeId": "109"
-      },
-      "door": {
-        "x": 1170,
-        "y": 916,
-        "region": "main"
-      }
-    },
-    {
-      "id": "105",
-      "label": "Аудитория 9-105",
-      "floor": 1,
-      "x": 1314,
-      "y": 883,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 1244.0,
-        "y": 850,
-        "width": 113.0,
-        "height": 66,
-        "label": "105",
-        "kind": "room",
-        "nodeId": "105"
-      },
-      "door": {
-        "x": 1314,
-        "y": 916,
-        "region": "main"
-      }
-    },
-    {
-      "id": "101",
-      "label": "Аудитория 9-101",
-      "floor": 1,
-      "x": 1473,
-      "y": 768.5,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 1411,
-        "y": 645,
-        "width": 124,
-        "height": 247,
-        "label": "101",
-        "kind": "room",
-        "nodeId": "101"
-      },
-      "door": {
-        "x": 1473,
-        "y": 892,
-        "region": "main"
-      }
-    },
-    {
-      "id": "122",
-      "label": "Аудитория 9-122",
-      "floor": 1,
-      "x": 517,
-      "y": 1000,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 474,
-        "y": 967,
-        "width": 101.5,
-        "height": 66,
-        "label": "122",
-        "kind": "room",
-        "nodeId": "122"
-      },
-      "door": {
-        "x": 517,
-        "y": 967,
-        "region": "main"
-      }
-    },
-    {
-      "id": "124",
-      "label": "Аудитория 9-124",
-      "floor": 1,
-      "x": 638,
-      "y": 1000,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 579.5,
-        "y": 967,
-        "width": 96.5,
-        "height": 66,
-        "label": "124",
-        "kind": "room",
-        "nodeId": "124"
-      },
-      "door": {
-        "x": 638,
-        "y": 967,
-        "region": "main"
-      }
-    },
-    {
-      "id": "118",
-      "label": "Аудитория 9-118",
-      "floor": 1,
-      "x": 718,
-      "y": 1000,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 680.0,
-        "y": 967,
-        "width": 79.5,
-        "height": 66,
-        "label": "118",
-        "kind": "room",
-        "nodeId": "118"
-      },
-      "door": {
-        "x": 718,
-        "y": 967,
         "region": "main"
       }
     },
@@ -2479,65 +2506,11 @@ window.BUILDING = {
       }
     },
     {
-      "id": "110",
-      "label": "Аудитория 9-110",
-      "floor": 1,
-      "x": 1158,
-      "y": 1000,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 1135,
-        "y": 967,
-        "width": 97,
-        "height": 66,
-        "label": "110",
-        "kind": "room",
-        "nodeId": "110"
-      },
-      "door": {
-        "x": 1158,
-        "y": 967,
-        "region": "main"
-      }
-    },
-    {
-      "id": "104",
-      "label": "Аудитория 9-104",
-      "floor": 1,
-      "x": 1380,
-      "y": 1000,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-1",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 1306,
-        "y": 967,
-        "width": 117,
-        "height": 66,
-        "label": "104",
-        "kind": "room",
-        "nodeId": "104"
-      },
-      "door": {
-        "x": 1380,
-        "y": 967,
-        "region": "main"
-      }
-    },
-    {
       "id": "sW1",
       "label": "Западная лестница",
       "floor": 1,
       "x": 588,
-      "y": 826,
+      "y": 816,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-1",
@@ -2597,7 +2570,7 @@ window.BUILDING = {
       "label": "Гардероб",
       "floor": 1,
       "x": 937.5,
-      "y": 430.0,
+      "y": 430,
       "kind": "poi",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-1",
@@ -2613,7 +2586,7 @@ window.BUILDING = {
       },
       "door": {
         "x": 975,
-        "y": 430.0,
+        "y": 430,
         "region": "branch"
       }
     },
@@ -2647,7 +2620,7 @@ window.BUILDING = {
       "label": "Банкомат СберБанка",
       "floor": 1,
       "x": 938.5,
-      "y": 721.0,
+      "y": 721,
       "kind": "poi",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-1",
@@ -2663,17 +2636,17 @@ window.BUILDING = {
       },
       "door": {
         "x": 975,
-        "y": 721.0,
+        "y": 721,
         "region": "branch"
       }
     },
     {
-      "id": "vtb-atm",
-      "label": "Банкомат ВТБ",
+      "id": "001",
+      "label": "Кабинет 001",
       "floor": 1,
       "x": 938.5,
       "y": 837.5,
-      "kind": "poi",
+      "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-1",
       "doorStatus": "approximate",
@@ -2682,22 +2655,24 @@ window.BUILDING = {
         "y": 810,
         "width": 73,
         "height": 55,
-        "label": "ВТБ",
-        "kind": "service",
-        "nodeId": "vtb-atm"
+        "label": "001",
+        "kind": "room",
+        "nodeId": "001"
       },
       "door": {
         "x": 975,
         "y": 837.5,
         "region": "branch"
-      }
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
     },
     {
       "id": "coffee",
       "label": "Брайт кофе",
       "floor": 1,
       "x": 1077.5,
-      "y": 534.0,
+      "y": 534,
       "kind": "poi",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-1",
@@ -2713,7 +2688,7 @@ window.BUILDING = {
       },
       "door": {
         "x": 1025,
-        "y": 534.0,
+        "y": 534,
         "region": "branch"
       }
     },
@@ -2722,7 +2697,7 @@ window.BUILDING = {
       "label": "Буфет",
       "floor": 1,
       "x": 1077.5,
-      "y": 774.0,
+      "y": 774,
       "kind": "poi",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-1",
@@ -2738,7 +2713,7 @@ window.BUILDING = {
       },
       "door": {
         "x": 1025,
-        "y": 774.0,
+        "y": 774,
         "region": "branch"
       }
     },
@@ -2747,7 +2722,7 @@ window.BUILDING = {
       "label": "Кабинет 007",
       "floor": 1,
       "x": 1093.5,
-      "y": 677.0,
+      "y": 677,
       "kind": "poi",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-1",
@@ -2763,7 +2738,7 @@ window.BUILDING = {
       },
       "door": {
         "x": 1025,
-        "y": 677.0,
+        "y": 677,
         "region": "branch"
       }
     },
@@ -2783,7 +2758,7 @@ window.BUILDING = {
         "x": 427,
         "y": 629,
         "width": 72,
-        "height": 99.0,
+        "height": 99,
         "label": "226а",
         "kind": "room",
         "nodeId": "226а"
@@ -2798,8 +2773,8 @@ window.BUILDING = {
       "id": "226б",
       "label": "Аудитория 9-226б",
       "floor": 2,
-      "x": 579,
-      "y": 640.0,
+      "x": 521,
+      "y": 578,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-2",
@@ -2807,17 +2782,17 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 543,
-        "y": 605,
+        "x": 485,
+        "y": 543,
         "width": 72,
-        "height": 70.0,
+        "height": 70,
         "label": "226б",
         "kind": "room",
         "nodeId": "226б"
       },
       "door": {
-        "x": 541,
-        "y": 640.0,
+        "x": 521,
+        "y": 613,
         "region": "west"
       }
     },
@@ -2826,7 +2801,7 @@ window.BUILDING = {
       "label": "Аудитория 9-226в",
       "floor": 2,
       "x": 579,
-      "y": 709.0,
+      "y": 709,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-2",
@@ -2835,43 +2810,16 @@ window.BUILDING = {
       "doorStatus": "approximate",
       "rect": {
         "x": 543,
-        "y": 675.0,
+        "y": 675,
         "width": 72,
-        "height": 68.0,
+        "height": 68,
         "label": "226в",
         "kind": "room",
         "nodeId": "226в"
       },
       "door": {
         "x": 541,
-        "y": 709.0,
-        "region": "west"
-      }
-    },
-    {
-      "id": "224",
-      "label": "Аудитория 9-224",
-      "floor": 2,
-      "x": 463,
-      "y": 781.625,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-2",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 427,
-        "y": 735.25,
-        "width": 72,
-        "height": 92.75,
-        "label": "224",
-        "kind": "room",
-        "nodeId": "224"
-      },
-      "door": {
-        "x": 501,
-        "y": 781.625,
+        "y": 709,
         "region": "west"
       }
     },
@@ -2880,7 +2828,7 @@ window.BUILDING = {
       "label": "Аудитория 9-217",
       "floor": 2,
       "x": 579,
-      "y": 766.0,
+      "y": 766,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-2",
@@ -2898,15 +2846,15 @@ window.BUILDING = {
       },
       "door": {
         "x": 541,
-        "y": 766.0,
+        "y": 766,
         "region": "west"
       }
     },
     {
-      "id": "215",
-      "label": "Аудитория 9-215",
+      "id": "213",
+      "label": "Аудитория 9-213",
       "floor": 2,
-      "x": 568,
+      "x": 593.5,
       "y": 817,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -2915,16 +2863,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 525,
+        "x": 545,
         "y": 784,
-        "width": 97.0,
+        "width": 97,
         "height": 66,
-        "label": "215",
+        "label": "213",
         "kind": "room",
-        "nodeId": "215"
+        "nodeId": "213"
       },
       "door": {
-        "x": 568,
+        "x": 593.5,
         "y": 850,
         "region": "main"
       }
@@ -2933,7 +2881,7 @@ window.BUILDING = {
       "id": "211",
       "label": "Аудитория 9-211",
       "floor": 2,
-      "x": 680,
+      "x": 695.75,
       "y": 817,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -2942,7 +2890,7 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 626.0,
+        "x": 646,
         "y": 784,
         "width": 99.5,
         "height": 66,
@@ -2951,7 +2899,7 @@ window.BUILDING = {
         "nodeId": "211"
       },
       "door": {
-        "x": 680,
+        "x": 695.75,
         "y": 850,
         "region": "main"
       }
@@ -3023,9 +2971,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1262.0,
+        "x": 1262,
         "y": 784,
-        "width": 67.0,
+        "width": 67,
         "height": 66,
         "label": "205",
         "kind": "room",
@@ -3050,9 +2998,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1333.0,
+        "x": 1333,
         "y": 784,
-        "width": 82.0,
+        "width": 82,
         "height": 66,
         "label": "203",
         "kind": "room",
@@ -3095,7 +3043,7 @@ window.BUILDING = {
       "id": "222",
       "label": "Аудитория 9-222",
       "floor": 2,
-      "x": 497,
+      "x": 481.5,
       "y": 934,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3106,14 +3054,14 @@ window.BUILDING = {
       "rect": {
         "x": 454,
         "y": 901,
-        "width": 86.0,
+        "width": 55,
         "height": 66,
         "label": "222",
         "kind": "room",
         "nodeId": "222"
       },
       "door": {
-        "x": 497,
+        "x": 481.5,
         "y": 901,
         "region": "main"
       }
@@ -3122,7 +3070,7 @@ window.BUILDING = {
       "id": "218",
       "label": "Аудитория 9-218",
       "floor": 2,
-      "x": 587,
+      "x": 601.5,
       "y": 934,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3131,16 +3079,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 544.0,
+        "x": 574,
         "y": 901,
-        "width": 85.0,
+        "width": 55,
         "height": 66,
         "label": "218",
         "kind": "room",
         "nodeId": "218"
       },
       "door": {
-        "x": 587,
+        "x": 601.5,
         "y": 901,
         "region": "main"
       }
@@ -3158,9 +3106,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 633.0,
+        "x": 633,
         "y": 901,
-        "width": 88.0,
+        "width": 88,
         "height": 66,
         "label": "216",
         "kind": "room",
@@ -3185,9 +3133,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 725.0,
+        "x": 725,
         "y": 901,
-        "width": 81.0,
+        "width": 81,
         "height": 66,
         "label": "214",
         "kind": "room",
@@ -3212,9 +3160,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 810.0,
+        "x": 810,
         "y": 901,
-        "width": 65.0,
+        "width": 65,
         "height": 66,
         "label": "212",
         "kind": "room",
@@ -3293,9 +3241,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1266.0,
+        "x": 1266,
         "y": 901,
-        "width": 73.0,
+        "width": 73,
         "height": 66,
         "label": "206",
         "kind": "room",
@@ -3320,9 +3268,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1343.0,
+        "x": 1343,
         "y": 901,
-        "width": 79.0,
+        "width": 79,
         "height": 66,
         "label": "204",
         "kind": "room",
@@ -3347,9 +3295,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1426.0,
+        "x": 1426,
         "y": 901,
-        "width": 85.0,
+        "width": 85,
         "height": 66,
         "label": "202",
         "kind": "room",
@@ -3365,8 +3313,8 @@ window.BUILDING = {
       "id": "sW2",
       "label": "Западная лестница",
       "floor": 2,
-      "x": 571,
-      "y": 750,
+      "x": 563,
+      "y": 643,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-2",
@@ -3398,7 +3346,7 @@ window.BUILDING = {
       "id": "sE2",
       "label": "Восточная лестница",
       "floor": 2,
-      "x": 1515,
+      "x": 1535,
       "y": 937,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
@@ -3435,7 +3383,7 @@ window.BUILDING = {
       "label": "Аудитория 9-330",
       "floor": 3,
       "x": 458,
-      "y": 639.0,
+      "y": 639,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-3",
@@ -3446,14 +3394,14 @@ window.BUILDING = {
         "x": 422,
         "y": 604,
         "width": 72,
-        "height": 70.0,
+        "height": 70,
         "label": "330",
         "kind": "room",
         "nodeId": "330"
       },
       "door": {
         "x": 496,
-        "y": 639.0,
+        "y": 639,
         "region": "west"
       }
     },
@@ -3471,9 +3419,9 @@ window.BUILDING = {
       "doorStatus": "approximate",
       "rect": {
         "x": 422,
-        "y": 674.0,
+        "y": 674,
         "width": 72,
-        "height": 75.0,
+        "height": 75,
         "label": "328",
         "kind": "room",
         "nodeId": "328"
@@ -3489,7 +3437,7 @@ window.BUILDING = {
       "label": "Аудитория 9-323",
       "floor": 3,
       "x": 574,
-      "y": 639.0,
+      "y": 639,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-3",
@@ -3500,14 +3448,14 @@ window.BUILDING = {
         "x": 538,
         "y": 604,
         "width": 72,
-        "height": 70.0,
+        "height": 70,
         "label": "323",
         "kind": "room",
         "nodeId": "323"
       },
       "door": {
         "x": 536,
-        "y": 639.0,
+        "y": 639,
         "region": "west"
       }
     },
@@ -3516,7 +3464,7 @@ window.BUILDING = {
       "label": "Аудитория 9-321",
       "floor": 3,
       "x": 574,
-      "y": 708.25,
+      "y": 699.5,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-3",
@@ -3525,16 +3473,16 @@ window.BUILDING = {
       "doorStatus": "approximate",
       "rect": {
         "x": 538,
-        "y": 674.0,
+        "y": 674,
         "width": 72,
-        "height": 68.5,
+        "height": 51,
         "label": "321",
         "kind": "room",
         "nodeId": "321"
       },
       "door": {
-        "x": 536,
-        "y": 708.25,
+        "x": 538,
+        "y": 699.5,
         "region": "west"
       }
     },
@@ -3570,7 +3518,7 @@ window.BUILDING = {
       "label": "Аудитория 9-319",
       "floor": 3,
       "x": 574,
-      "y": 775.0,
+      "y": 775,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-3",
@@ -3588,7 +3536,7 @@ window.BUILDING = {
       },
       "door": {
         "x": 536,
-        "y": 775.0,
+        "y": 775,
         "region": "west"
       }
     },
@@ -3596,7 +3544,7 @@ window.BUILDING = {
       "id": "317",
       "label": "Аудитория 9-317",
       "floor": 3,
-      "x": 557,
+      "x": 571,
       "y": 826,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3605,25 +3553,25 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 514,
+        "x": 540,
         "y": 793,
-        "width": 97.5,
+        "width": 62,
         "height": 66,
         "label": "317",
         "kind": "room",
         "nodeId": "317"
       },
       "door": {
-        "x": 557,
-        "y": 859,
-        "region": "main"
+        "x": 540,
+        "y": 826,
+        "region": "west"
       }
     },
     {
       "id": "313",
       "label": "Аудитория 9-313",
       "floor": 3,
-      "x": 670,
+      "x": 703,
       "y": 826,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3632,16 +3580,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 615.5,
+        "x": 672,
         "y": 793,
-        "width": 100.0,
+        "width": 62,
         "height": 66,
         "label": "313",
         "kind": "room",
         "nodeId": "313"
       },
       "door": {
-        "x": 670,
+        "x": 703,
         "y": 859,
         "region": "main"
       }
@@ -3661,7 +3609,7 @@ window.BUILDING = {
       "rect": {
         "x": 1135,
         "y": 793,
-        "width": 65.0,
+        "width": 65,
         "height": 66,
         "label": "309",
         "kind": "room",
@@ -3686,7 +3634,7 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1272.0,
+        "x": 1272,
         "y": 793,
         "width": 71.5,
         "height": 66,
@@ -3704,7 +3652,7 @@ window.BUILDING = {
       "id": "305",
       "label": "Аудитория 9-305",
       "floor": 3,
-      "x": 1387,
+      "x": 1377.5,
       "y": 826,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3715,14 +3663,14 @@ window.BUILDING = {
       "rect": {
         "x": 1347.5,
         "y": 793,
-        "width": 91.5,
+        "width": 60,
         "height": 66,
         "label": "305",
         "kind": "room",
         "nodeId": "305"
       },
       "door": {
-        "x": 1387,
+        "x": 1377.5,
         "y": 859,
         "region": "main"
       }
@@ -3731,7 +3679,7 @@ window.BUILDING = {
       "id": "301",
       "label": "Аудитория 9-301",
       "floor": 3,
-      "x": 1495,
+      "x": 1506.5,
       "y": 826,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3740,16 +3688,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1443.0,
+        "x": 1476.5,
         "y": 793,
-        "width": 95.0,
+        "width": 60,
         "height": 66,
         "label": "301",
         "kind": "room",
         "nodeId": "301"
       },
       "door": {
-        "x": 1495,
+        "x": 1506.5,
         "y": 859,
         "region": "main"
       }
@@ -3769,7 +3717,7 @@ window.BUILDING = {
       "rect": {
         "x": 427,
         "y": 910,
-        "width": 74.0,
+        "width": 74,
         "height": 66,
         "label": "324",
         "kind": "room",
@@ -3794,7 +3742,7 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 505.0,
+        "x": 505,
         "y": 910,
         "width": 66.5,
         "height": 66,
@@ -3823,7 +3771,7 @@ window.BUILDING = {
       "rect": {
         "x": 575.5,
         "y": 910,
-        "width": 76.0,
+        "width": 76,
         "height": 66,
         "label": "320",
         "kind": "room",
@@ -3850,7 +3798,7 @@ window.BUILDING = {
       "rect": {
         "x": 655.5,
         "y": 910,
-        "width": 88.0,
+        "width": 88,
         "height": 66,
         "label": "318",
         "kind": "room",
@@ -3866,7 +3814,7 @@ window.BUILDING = {
       "id": "316",
       "label": "Аудитория 9-316",
       "floor": 3,
-      "x": 795,
+      "x": 776.875,
       "y": 943,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3877,14 +3825,14 @@ window.BUILDING = {
       "rect": {
         "x": 747.5,
         "y": 910,
-        "width": 121.5,
+        "width": 58.75,
         "height": 66,
         "label": "316",
         "kind": "room",
         "nodeId": "316"
       },
       "door": {
-        "x": 795,
+        "x": 776.875,
         "y": 910,
         "region": "main"
       }
@@ -3893,7 +3841,7 @@ window.BUILDING = {
       "id": "310",
       "label": "Аудитория 9-310",
       "floor": 3,
-      "x": 1160,
+      "x": 1229,
       "y": 943,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3902,16 +3850,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1135,
+        "x": 1199,
         "y": 910,
-        "width": 60.5,
+        "width": 60,
         "height": 66,
         "label": "310",
         "kind": "room",
         "nodeId": "310"
       },
       "door": {
-        "x": 1160,
+        "x": 1229,
         "y": 910,
         "region": "main"
       }
@@ -3920,7 +3868,7 @@ window.BUILDING = {
       "id": "308",
       "label": "Аудитория 9-308",
       "floor": 3,
-      "x": 1235,
+      "x": 1293,
       "y": 943,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3929,16 +3877,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1199.5,
+        "x": 1263,
         "y": 910,
-        "width": 67.0,
+        "width": 60,
         "height": 66,
         "label": "308",
         "kind": "room",
         "nodeId": "308"
       },
       "door": {
-        "x": 1235,
+        "x": 1293,
         "y": 910,
         "region": "main"
       }
@@ -3947,7 +3895,7 @@ window.BUILDING = {
       "id": "306",
       "label": "Аудитория 9-306",
       "floor": 3,
-      "x": 1302,
+      "x": 1357,
       "y": 943,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3956,16 +3904,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1270.5,
+        "x": 1327,
         "y": 910,
-        "width": 71.5,
+        "width": 60,
         "height": 66,
         "label": "306",
         "kind": "room",
         "nodeId": "306"
       },
       "door": {
-        "x": 1302,
+        "x": 1357,
         "y": 910,
         "region": "main"
       }
@@ -3974,7 +3922,7 @@ window.BUILDING = {
       "id": "304",
       "label": "Аудитория 9-304",
       "floor": 3,
-      "x": 1386,
+      "x": 1421,
       "y": 943,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -3983,16 +3931,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1346.0,
+        "x": 1391,
         "y": 910,
-        "width": 77.0,
+        "width": 60,
         "height": 66,
         "label": "304",
         "kind": "room",
         "nodeId": "304"
       },
       "door": {
-        "x": 1386,
+        "x": 1421,
         "y": 910,
         "region": "main"
       }
@@ -4001,7 +3949,7 @@ window.BUILDING = {
       "id": "302",
       "label": "Аудитория 9-302",
       "floor": 3,
-      "x": 1464,
+      "x": 1485,
       "y": 943,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -4010,16 +3958,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1427.0,
+        "x": 1455,
         "y": 910,
-        "width": 80.0,
+        "width": 60,
         "height": 66,
         "label": "302",
         "kind": "room",
         "nodeId": "302"
       },
       "door": {
-        "x": 1464,
+        "x": 1485,
         "y": 910,
         "region": "main"
       }
@@ -4029,7 +3977,7 @@ window.BUILDING = {
       "label": "Западная лестница",
       "floor": 3,
       "x": 566,
-      "y": 750,
+      "y": 743,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-3",
@@ -4061,7 +4009,7 @@ window.BUILDING = {
       "id": "sE3",
       "label": "Восточная лестница",
       "floor": 3,
-      "x": 1515,
+      "x": 1539,
       "y": 946,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
@@ -4094,11 +4042,11 @@ window.BUILDING = {
       }
     },
     {
-      "id": "20",
-      "label": "Кабинет 20",
+      "id": "22",
+      "label": "Кабинет 22 · слева",
       "floor": 3,
       "x": 927.5,
-      "y": 717.0,
+      "y": 717,
       "kind": "poi",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-3",
@@ -4108,22 +4056,22 @@ window.BUILDING = {
         "y": 692,
         "width": 95,
         "height": 50,
-        "label": "20",
+        "label": "22",
         "kind": "service",
-        "nodeId": "20"
+        "nodeId": "22"
       },
       "door": {
         "x": 975,
-        "y": 717.0,
+        "y": 717,
         "region": "branch"
       }
     },
     {
-      "id": "22а",
-      "label": "Кабинет 22а",
+      "id": "22-right",
+      "label": "Кабинет 22 · справа",
       "floor": 3,
       "x": 1057,
-      "y": 665.0,
+      "y": 665,
       "kind": "poi",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-3",
@@ -4133,13 +4081,13 @@ window.BUILDING = {
         "y": 640,
         "width": 76,
         "height": 50,
-        "label": "22а",
+        "label": "22",
         "kind": "service",
-        "nodeId": "22а"
+        "nodeId": "22-right"
       },
       "door": {
         "x": 1019,
-        "y": 665.0,
+        "y": 665,
         "region": "branch"
       }
     },
@@ -4199,8 +4147,8 @@ window.BUILDING = {
       "id": "428",
       "label": "Аудитория 9-428",
       "floor": 4,
-      "x": 562,
-      "y": 686.25,
+      "x": 504,
+      "y": 581.75,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-4",
@@ -4208,8 +4156,8 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 526,
-        "y": 637,
+        "x": 468,
+        "y": 532.5,
         "width": 72,
         "height": 98.5,
         "label": "428",
@@ -4217,8 +4165,8 @@ window.BUILDING = {
         "nodeId": "428"
       },
       "door": {
-        "x": 524,
-        "y": 686.25,
+        "x": 504,
+        "y": 631,
         "region": "west"
       }
     },
@@ -4254,7 +4202,7 @@ window.BUILDING = {
       "label": "Аудитория 9-417",
       "floor": 4,
       "x": 562,
-      "y": 783.0,
+      "y": 783,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-4",
@@ -4272,7 +4220,7 @@ window.BUILDING = {
       },
       "door": {
         "x": 524,
-        "y": 783.0,
+        "y": 783,
         "region": "west"
       }
     },
@@ -4280,7 +4228,7 @@ window.BUILDING = {
       "id": "415",
       "label": "Аудитория 9-415",
       "floor": 4,
-      "x": 539,
+      "x": 550.25,
       "y": 834,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -4289,16 +4237,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 496,
+        "x": 528,
         "y": 801,
-        "width": 76.5,
+        "width": 44.5,
         "height": 66,
         "label": "415",
         "kind": "room",
         "nodeId": "415"
       },
       "door": {
-        "x": 539,
+        "x": 550.25,
         "y": 867,
         "region": "main"
       }
@@ -4343,9 +4291,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 651.0,
+        "x": 651,
         "y": 801,
-        "width": 70.0,
+        "width": 70,
         "height": 66,
         "label": "413а",
         "kind": "room",
@@ -4372,7 +4320,7 @@ window.BUILDING = {
       "rect": {
         "x": 1135,
         "y": 801,
-        "width": 67.0,
+        "width": 67,
         "height": 66,
         "label": "407а",
         "kind": "room",
@@ -4415,7 +4363,7 @@ window.BUILDING = {
       "id": "403",
       "label": "Аудитория 9-403",
       "floor": 4,
-      "x": 1420,
+      "x": 1407,
       "y": 834,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -4424,16 +4372,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1376.0,
+        "x": 1376,
         "y": 801,
-        "width": 87.0,
+        "width": 62,
         "height": 66,
         "label": "403",
         "kind": "room",
         "nodeId": "403"
       },
       "door": {
-        "x": 1420,
+        "x": 1407,
         "y": 867,
         "region": "main"
       }
@@ -4443,7 +4391,7 @@ window.BUILDING = {
       "label": "Аудитория 9-401",
       "floor": 4,
       "x": 1504,
-      "y": 744.0,
+      "y": 744,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-4",
@@ -4496,7 +4444,7 @@ window.BUILDING = {
       "id": "420",
       "label": "Аудитория 9-420",
       "floor": 4,
-      "x": 529,
+      "x": 535,
       "y": 951,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -4507,14 +4455,14 @@ window.BUILDING = {
       "rect": {
         "x": 499.5,
         "y": 918,
-        "width": 92.0,
+        "width": 71,
         "height": 66,
         "label": "420",
         "kind": "room",
         "nodeId": "420"
       },
       "door": {
-        "x": 529,
+        "x": 535,
         "y": 918,
         "region": "main"
       }
@@ -4523,7 +4471,7 @@ window.BUILDING = {
       "id": "416",
       "label": "Аудитория 9-416",
       "floor": 4,
-      "x": 658,
+      "x": 687,
       "y": 951,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -4532,16 +4480,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 595.5,
+        "x": 651.5,
         "y": 918,
-        "width": 136.5,
+        "width": 71,
         "height": 66,
         "label": "416",
         "kind": "room",
         "nodeId": "416"
       },
       "door": {
-        "x": 658,
+        "x": 687,
         "y": 918,
         "region": "main"
       }
@@ -4550,7 +4498,7 @@ window.BUILDING = {
       "id": "412",
       "label": "Аудитория 9-412",
       "floor": 4,
-      "x": 835,
+      "x": 839,
       "y": 951,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -4559,16 +4507,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 761,
+        "x": 803.5,
         "y": 918,
-        "width": 114,
+        "width": 71,
         "height": 66,
         "label": "412",
         "kind": "room",
         "nodeId": "412"
       },
       "door": {
-        "x": 835,
+        "x": 839,
         "y": 918,
         "region": "main"
       }
@@ -4588,7 +4536,7 @@ window.BUILDING = {
       "rect": {
         "x": 1135,
         "y": 918,
-        "width": 56.0,
+        "width": 56,
         "height": 66,
         "label": "410",
         "kind": "room",
@@ -4613,7 +4561,7 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1195.0,
+        "x": 1195,
         "y": 918,
         "width": 73.5,
         "height": 66,
@@ -4667,9 +4615,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1356.0,
+        "x": 1356,
         "y": 918,
-        "width": 84.0,
+        "width": 84,
         "height": 66,
         "label": "404",
         "kind": "room",
@@ -4718,7 +4666,7 @@ window.BUILDING = {
       "id": "sE4",
       "label": "Восточная лестница",
       "floor": 4,
-      "x": 1515,
+      "x": 1538,
       "y": 954,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
@@ -4805,8 +4753,8 @@ window.BUILDING = {
       "id": "530",
       "label": "Аудитория 9-530",
       "floor": 5,
-      "x": 545,
-      "y": 685.5,
+      "x": 487,
+      "y": 577.5,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-5",
@@ -4814,17 +4762,17 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 509,
-        "y": 634,
+        "x": 451,
+        "y": 526,
         "width": 72,
-        "height": 103.0,
+        "height": 103,
         "label": "530",
         "kind": "room",
         "nodeId": "530"
       },
       "door": {
-        "x": 507,
-        "y": 685.5,
+        "x": 487,
+        "y": 629,
         "region": "west"
       }
     },
@@ -4886,7 +4834,7 @@ window.BUILDING = {
       "id": "517",
       "label": "Аудитория 9-517",
       "floor": 5,
-      "x": 516,
+      "x": 540,
       "y": 841,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -4895,16 +4843,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 473,
+        "x": 511,
         "y": 808,
-        "width": 104.0,
+        "width": 58,
         "height": 66,
         "label": "517",
         "kind": "room",
         "nodeId": "517"
       },
       "door": {
-        "x": 516,
+        "x": 540,
         "y": 874,
         "region": "main"
       }
@@ -4913,7 +4861,7 @@ window.BUILDING = {
       "id": "513",
       "label": "Аудитория 9-513",
       "floor": 5,
-      "x": 642,
+      "x": 664,
       "y": 841,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -4922,16 +4870,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 581.0,
+        "x": 635,
         "y": 808,
-        "width": 113.5,
+        "width": 58,
         "height": 66,
         "label": "513",
         "kind": "room",
         "nodeId": "513"
       },
       "door": {
-        "x": 642,
+        "x": 664,
         "y": 874,
         "region": "main"
       }
@@ -4978,7 +4926,7 @@ window.BUILDING = {
       "rect": {
         "x": 1135,
         "y": 808,
-        "width": 70.0,
+        "width": 70,
         "height": 66,
         "label": "509",
         "kind": "room",
@@ -5013,60 +4961,6 @@ window.BUILDING = {
       },
       "door": {
         "x": 1317,
-        "y": 874,
-        "region": "main"
-      }
-    },
-    {
-      "id": "505",
-      "label": "Аудитория 9-505",
-      "floor": 5,
-      "x": 1405,
-      "y": 841,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-5",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 1363.0,
-        "y": 808,
-        "width": 67.5,
-        "height": 66,
-        "label": "505",
-        "kind": "room",
-        "nodeId": "505"
-      },
-      "door": {
-        "x": 1405,
-        "y": 874,
-        "region": "main"
-      }
-    },
-    {
-      "id": "503",
-      "label": "Аудитория 9-503",
-      "floor": 5,
-      "x": 1460,
-      "y": 841,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-5",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 1434.5,
-        "y": 808,
-        "width": 63.0,
-        "height": 66,
-        "label": "503",
-        "kind": "room",
-        "nodeId": "503"
-      },
-      "door": {
-        "x": 1460,
         "y": 874,
         "region": "main"
       }
@@ -5140,7 +5034,7 @@ window.BUILDING = {
       "rect": {
         "x": 472.5,
         "y": 925,
-        "width": 96.0,
+        "width": 96,
         "height": 66,
         "label": "522",
         "kind": "room",
@@ -5180,64 +5074,10 @@ window.BUILDING = {
       }
     },
     {
-      "id": "516",
-      "label": "Аудитория 9-516",
-      "floor": 5,
-      "x": 746,
-      "y": 958,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-5",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 696.0,
-        "y": 925,
-        "width": 86.0,
-        "height": 66,
-        "label": "516",
-        "kind": "room",
-        "nodeId": "516"
-      },
-      "door": {
-        "x": 746,
-        "y": 925,
-        "region": "main"
-      }
-    },
-    {
-      "id": "514",
-      "label": "Аудитория 9-514",
-      "floor": 5,
-      "x": 822,
-      "y": 958,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-5",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 786.0,
-        "y": 925,
-        "width": 89.0,
-        "height": 66,
-        "label": "514",
-        "kind": "room",
-        "nodeId": "514"
-      },
-      "door": {
-        "x": 822,
-        "y": 925,
-        "region": "main"
-      }
-    },
-    {
       "id": "510",
       "label": "Аудитория 9-510",
       "floor": 5,
-      "x": 1165,
+      "x": 1229,
       "y": 958,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -5246,16 +5086,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1135,
+        "x": 1199,
         "y": 925,
-        "width": 68.5,
+        "width": 60,
         "height": 66,
         "label": "510",
         "kind": "room",
         "nodeId": "510"
       },
       "door": {
-        "x": 1165,
+        "x": 1229,
         "y": 925,
         "region": "main"
       }
@@ -5264,7 +5104,7 @@ window.BUILDING = {
       "id": "508",
       "label": "Аудитория 9-508",
       "floor": 5,
-      "x": 1246,
+      "x": 1293,
       "y": 958,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -5273,16 +5113,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1207.5,
+        "x": 1263,
         "y": 925,
-        "width": 73.5,
+        "width": 60,
         "height": 66,
         "label": "508",
         "kind": "room",
         "nodeId": "508"
       },
       "door": {
-        "x": 1246,
+        "x": 1293,
         "y": 925,
         "region": "main"
       }
@@ -5291,7 +5131,7 @@ window.BUILDING = {
       "id": "506",
       "label": "Аудитория 9-506",
       "floor": 5,
-      "x": 1320,
+      "x": 1357,
       "y": 958,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -5300,16 +5140,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1285.0,
+        "x": 1327,
         "y": 925,
-        "width": 73.5,
+        "width": 60,
         "height": 66,
         "label": "506",
         "kind": "room",
         "nodeId": "506"
       },
       "door": {
-        "x": 1320,
+        "x": 1357,
         "y": 925,
         "region": "main"
       }
@@ -5318,7 +5158,7 @@ window.BUILDING = {
       "id": "504",
       "label": "Аудитория 9-504",
       "floor": 5,
-      "x": 1401,
+      "x": 1421,
       "y": 958,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -5327,16 +5167,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1362.5,
+        "x": 1391,
         "y": 925,
-        "width": 81.5,
+        "width": 60,
         "height": 66,
         "label": "504",
         "kind": "room",
         "nodeId": "504"
       },
       "door": {
-        "x": 1401,
+        "x": 1421,
         "y": 925,
         "region": "main"
       }
@@ -5378,7 +5218,7 @@ window.BUILDING = {
       "id": "sE5",
       "label": "Восточная лестница",
       "floor": 5,
-      "x": 1515,
+      "x": 1539,
       "y": 961,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
@@ -5441,8 +5281,8 @@ window.BUILDING = {
       "id": "626",
       "label": "Аудитория 9-626",
       "floor": 6,
-      "x": 528,
-      "y": 687.0,
+      "x": 470,
+      "y": 581,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-6",
@@ -5450,17 +5290,17 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 492,
-        "y": 636,
+        "x": 434,
+        "y": 530,
         "width": 72,
-        "height": 102.0,
+        "height": 102,
         "label": "626",
         "kind": "room",
         "nodeId": "626"
       },
       "door": {
-        "x": 490,
-        "y": 687.0,
+        "x": 470,
+        "y": 632,
         "region": "west"
       }
     },
@@ -5496,7 +5336,7 @@ window.BUILDING = {
       "label": "Аудитория 9-615",
       "floor": 6,
       "x": 528,
-      "y": 794.0,
+      "y": 794,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-6",
@@ -5514,7 +5354,7 @@ window.BUILDING = {
       },
       "door": {
         "x": 490,
-        "y": 794.0,
+        "y": 794,
         "region": "west"
       }
     },
@@ -5522,7 +5362,7 @@ window.BUILDING = {
       "id": "613",
       "label": "Аудитория 9-613",
       "floor": 6,
-      "x": 495,
+      "x": 513.75,
       "y": 850,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -5531,16 +5371,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 452,
+        "x": 494,
         "y": 817,
-        "width": 81.5,
+        "width": 39.5,
         "height": 66,
         "label": "613",
         "kind": "room",
         "nodeId": "613"
       },
       "door": {
-        "x": 495,
+        "x": 513.75,
         "y": 883,
         "region": "main"
       }
@@ -5585,7 +5425,7 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 619.0,
+        "x": 619,
         "y": 817,
         "width": 78.5,
         "height": 66,
@@ -5641,7 +5481,7 @@ window.BUILDING = {
       "rect": {
         "x": 1135,
         "y": 817,
-        "width": 70.0,
+        "width": 70,
         "height": 66,
         "label": "607",
         "kind": "room",
@@ -5668,7 +5508,7 @@ window.BUILDING = {
       "rect": {
         "x": 1284.5,
         "y": 817,
-        "width": 80.0,
+        "width": 80,
         "height": 66,
         "label": "605",
         "kind": "room",
@@ -5712,7 +5552,7 @@ window.BUILDING = {
       "label": "Аудитория 9-601",
       "floor": 6,
       "x": 1530,
-      "y": 752.0,
+      "y": 752,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-6",
@@ -5776,7 +5616,7 @@ window.BUILDING = {
       "rect": {
         "x": 566,
         "y": 934,
-        "width": 118.0,
+        "width": 118,
         "height": 66,
         "label": "616",
         "kind": "room",
@@ -5789,25 +5629,25 @@ window.BUILDING = {
       }
     },
     {
-      "id": "614",
-      "label": "Аудитория 9-614",
+      "id": "612",
+      "label": "Аудитория 9-612",
       "floor": 6,
       "x": 732,
       "y": 967,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-6",
-      "existenceStatus": "visible-label",
+      "existenceStatus": "user-confirmed",
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 688.0,
+        "x": 688,
         "y": 934,
-        "width": 118.0,
+        "width": 118,
         "height": 66,
-        "label": "614",
+        "label": "612",
         "kind": "room",
-        "nodeId": "614"
+        "nodeId": "612"
       },
       "door": {
         "x": 732,
@@ -5819,7 +5659,7 @@ window.BUILDING = {
       "id": "610",
       "label": "Аудитория 9-610",
       "floor": 6,
-      "x": 1168,
+      "x": 1170,
       "y": 967,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -5830,14 +5670,14 @@ window.BUILDING = {
       "rect": {
         "x": 1135,
         "y": 934,
-        "width": 67.5,
+        "width": 70,
         "height": 66,
         "label": "610",
         "kind": "room",
         "nodeId": "610"
       },
       "door": {
-        "x": 1168,
+        "x": 1170,
         "y": 934,
         "region": "main"
       }
@@ -5846,7 +5686,7 @@ window.BUILDING = {
       "id": "608",
       "label": "Аудитория 9-608",
       "floor": 6,
-      "x": 1241,
+      "x": 1244,
       "y": 967,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -5855,16 +5695,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1206.5,
+        "x": 1209,
         "y": 934,
-        "width": 77.5,
+        "width": 70,
         "height": 66,
         "label": "608",
         "kind": "room",
         "nodeId": "608"
       },
       "door": {
-        "x": 1241,
+        "x": 1244,
         "y": 934,
         "region": "main"
       }
@@ -5906,7 +5746,7 @@ window.BUILDING = {
       "id": "sE6",
       "label": "Восточная лестница",
       "floor": 6,
-      "x": 1515,
+      "x": 1539,
       "y": 970,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
@@ -5944,8 +5784,8 @@ window.BUILDING = {
       "id": "734",
       "label": "Аудитория 9-734",
       "floor": 7,
-      "x": 503,
-      "y": 622.5,
+      "x": 445,
+      "y": 551.5,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-7",
@@ -5953,17 +5793,17 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 467,
-        "y": 585,
+        "x": 409,
+        "y": 514,
         "width": 72,
-        "height": 75.0,
+        "height": 75,
         "label": "734",
         "kind": "room",
         "nodeId": "734"
       },
       "door": {
-        "x": 465,
-        "y": 622.5,
+        "x": 445,
+        "y": 589,
         "region": "west"
       }
     },
@@ -5999,7 +5839,7 @@ window.BUILDING = {
       "label": "Аудитория 9-728",
       "floor": 7,
       "x": 503,
-      "y": 704.875,
+      "y": 699.125,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-7",
@@ -6010,14 +5850,14 @@ window.BUILDING = {
         "x": 467,
         "y": 661.25,
         "width": 72,
-        "height": 87.25,
+        "height": 75.75,
         "label": "728",
         "kind": "room",
         "nodeId": "728"
       },
       "door": {
-        "x": 465,
-        "y": 704.875,
+        "x": 467,
+        "y": 699.125,
         "region": "west"
       }
     },
@@ -6052,8 +5892,8 @@ window.BUILDING = {
       "id": "724",
       "label": "Аудитория 9-724",
       "floor": 7,
-      "x": 410,
-      "y": 858,
+      "x": 389,
+      "y": 874,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-7",
@@ -6061,18 +5901,18 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 367,
-        "y": 825,
-        "width": 73.5,
-        "height": 66,
+        "x": 353,
+        "y": 853,
+        "width": 72,
+        "height": 42,
         "label": "724",
         "kind": "room",
         "nodeId": "724"
       },
       "door": {
-        "x": 410,
-        "y": 891,
-        "region": "main"
+        "x": 425,
+        "y": 874,
+        "region": "west"
       }
     },
     {
@@ -6080,7 +5920,7 @@ window.BUILDING = {
       "label": "Аудитория 9-717",
       "floor": 7,
       "x": 503,
-      "y": 798.0,
+      "y": 798,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-7",
@@ -6098,7 +5938,7 @@ window.BUILDING = {
       },
       "door": {
         "x": 465,
-        "y": 798.0,
+        "y": 798,
         "region": "west"
       }
     },
@@ -6106,7 +5946,7 @@ window.BUILDING = {
       "id": "715",
       "label": "Аудитория 9-715",
       "floor": 7,
-      "x": 475,
+      "x": 500.25,
       "y": 858,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -6115,16 +5955,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 444.5,
+        "x": 469,
         "y": 825,
-        "width": 87.0,
+        "width": 62.5,
         "height": 66,
         "label": "715",
         "kind": "room",
         "nodeId": "715"
       },
       "door": {
-        "x": 475,
+        "x": 500.25,
         "y": 891,
         "region": "main"
       }
@@ -6144,7 +5984,7 @@ window.BUILDING = {
       "rect": {
         "x": 535.5,
         "y": 825,
-        "width": 115.0,
+        "width": 115,
         "height": 66,
         "label": "713",
         "kind": "room",
@@ -6169,9 +6009,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 758.0,
+        "x": 758,
         "y": 825,
-        "width": 115.0,
+        "width": 115,
         "height": 66,
         "label": "711",
         "kind": "room",
@@ -6225,7 +6065,7 @@ window.BUILDING = {
       "rect": {
         "x": 1295.5,
         "y": 825,
-        "width": 79.0,
+        "width": 79,
         "height": 66,
         "label": "707",
         "kind": "room",
@@ -6233,60 +6073,6 @@ window.BUILDING = {
       },
       "door": {
         "x": 1333,
-        "y": 891,
-        "region": "main"
-      }
-    },
-    {
-      "id": "705",
-      "label": "Аудитория 9-705",
-      "floor": 7,
-      "x": 1420,
-      "y": 858,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-7",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 1378.5,
-        "y": 825,
-        "width": 72.5,
-        "height": 66,
-        "label": "705",
-        "kind": "room",
-        "nodeId": "705"
-      },
-      "door": {
-        "x": 1420,
-        "y": 891,
-        "region": "main"
-      }
-    },
-    {
-      "id": "703",
-      "label": "Аудитория 9-703",
-      "floor": 7,
-      "x": 1486,
-      "y": 858,
-      "kind": "room",
-      "positionStatus": "reconstructed-vector-plan",
-      "source": "floor-7",
-      "existenceStatus": "visible-label",
-      "floorStatus": "screenshot-and-number",
-      "doorStatus": "approximate",
-      "rect": {
-        "x": 1455.0,
-        "y": 825,
-        "width": 65.5,
-        "height": 66,
-        "label": "703",
-        "kind": "room",
-        "nodeId": "703"
-      },
-      "door": {
-        "x": 1486,
         "y": 891,
         "region": "main"
       }
@@ -6322,8 +6108,8 @@ window.BUILDING = {
       "id": "722",
       "label": "Аудитория 9-722",
       "floor": 7,
-      "x": 410,
-      "y": 975,
+      "x": 389,
+      "y": 920,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-7",
@@ -6331,25 +6117,25 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 367,
-        "y": 942,
-        "width": 75.5,
-        "height": 66,
+        "x": 353,
+        "y": 899,
+        "width": 72,
+        "height": 42,
         "label": "722",
         "kind": "room",
         "nodeId": "722"
       },
       "door": {
-        "x": 410,
-        "y": 942,
-        "region": "main"
+        "x": 425,
+        "y": 920,
+        "region": "west"
       }
     },
     {
       "id": "720",
       "label": "Аудитория 9-720",
       "floor": 7,
-      "x": 479,
+      "x": 481.5,
       "y": 975,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -6360,14 +6146,14 @@ window.BUILDING = {
       "rect": {
         "x": 446.5,
         "y": 942,
-        "width": 99.5,
+        "width": 70,
         "height": 66,
         "label": "720",
         "kind": "room",
         "nodeId": "720"
       },
       "door": {
-        "x": 479,
+        "x": 481.5,
         "y": 942,
         "region": "main"
       }
@@ -6376,7 +6162,7 @@ window.BUILDING = {
       "id": "716",
       "label": "Аудитория 9-716",
       "floor": 7,
-      "x": 617,
+      "x": 629.5,
       "y": 975,
       "kind": "room",
       "positionStatus": "reconstructed-vector-plan",
@@ -6385,16 +6171,16 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 550.0,
+        "x": 594.5,
         "y": 942,
-        "width": 116.0,
+        "width": 70,
         "height": 66,
         "label": "716",
         "kind": "room",
         "nodeId": "716"
       },
       "door": {
-        "x": 617,
+        "x": 629.5,
         "y": 942,
         "region": "main"
       }
@@ -6412,7 +6198,7 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 670.0,
+        "x": 670,
         "y": 942,
         "width": 94.5,
         "height": 66,
@@ -6468,7 +6254,7 @@ window.BUILDING = {
       "rect": {
         "x": 1135,
         "y": 942,
-        "width": 75.0,
+        "width": 75,
         "height": 66,
         "label": "710",
         "kind": "room",
@@ -6493,9 +6279,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1214.0,
+        "x": 1214,
         "y": 942,
-        "width": 77.0,
+        "width": 77,
         "height": 66,
         "label": "708",
         "kind": "room",
@@ -6520,9 +6306,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1295.0,
+        "x": 1295,
         "y": 942,
-        "width": 79.0,
+        "width": 79,
         "height": 66,
         "label": "706",
         "kind": "room",
@@ -6547,9 +6333,9 @@ window.BUILDING = {
       "floorStatus": "screenshot-and-number",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1378.0,
+        "x": 1378,
         "y": 942,
-        "width": 81.0,
+        "width": 81,
         "height": 66,
         "label": "704",
         "kind": "room",
@@ -6566,7 +6352,7 @@ window.BUILDING = {
       "label": "Западная лестница",
       "floor": 7,
       "x": 495,
-      "y": 750,
+      "y": 756,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
       "source": "floor-7",
@@ -6598,7 +6384,7 @@ window.BUILDING = {
       "id": "sE7",
       "label": "Восточная лестница",
       "floor": 7,
-      "x": 1515,
+      "x": 1546,
       "y": 978,
       "kind": "stairs",
       "positionStatus": "reconstructed-vector-plan",
@@ -6607,7 +6393,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-west-1",
-      "label": "Санузел · запад · 1 этаж",
+      "label": "Мужской туалет · 1 этаж",
       "floor": 1,
       "x": 788,
       "y": 883,
@@ -6616,11 +6402,11 @@ window.BUILDING = {
       "source": "floor-1",
       "doorStatus": "approximate",
       "rect": {
-        "x": 721.0,
+        "x": 762,
         "y": 850,
-        "width": 90.5,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "М",
         "kind": "toilet",
         "nodeId": "wc-west-1"
       },
@@ -6632,7 +6418,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-west-2",
-      "label": "Санузел · запад · 2 этаж",
+      "label": "Мужской туалет · 2 этаж",
       "floor": 2,
       "x": 775,
       "y": 817,
@@ -6641,11 +6427,11 @@ window.BUILDING = {
       "source": "floor-2",
       "doorStatus": "approximate",
       "rect": {
-        "x": 729.5,
+        "x": 749,
         "y": 784,
-        "width": 69.0,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "М",
         "kind": "toilet",
         "nodeId": "wc-west-2"
       },
@@ -6657,7 +6443,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-east-2",
-      "label": "Санузел · восток · 2 этаж",
+      "label": "Женский туалет · 2 этаж",
       "floor": 2,
       "x": 1230,
       "y": 817,
@@ -6666,11 +6452,11 @@ window.BUILDING = {
       "source": "floor-2",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1198.5,
+        "x": 1204,
         "y": 784,
-        "width": 59.5,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "Ж",
         "kind": "toilet",
         "nodeId": "wc-east-2"
       },
@@ -6682,7 +6468,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-west-3",
-      "label": "Санузел · запад · 3 этаж",
+      "label": "Мужской туалет · 3 этаж",
       "floor": 3,
       "x": 765,
       "y": 826,
@@ -6691,11 +6477,11 @@ window.BUILDING = {
       "source": "floor-3",
       "doorStatus": "approximate",
       "rect": {
-        "x": 719.5,
+        "x": 739,
         "y": 793,
-        "width": 119.5,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "М",
         "kind": "toilet",
         "nodeId": "wc-west-3"
       },
@@ -6707,7 +6493,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-east-3",
-      "label": "Санузел · восток · 3 этаж",
+      "label": "Женский туалет · 3 этаж",
       "floor": 3,
       "x": 1236,
       "y": 826,
@@ -6716,11 +6502,11 @@ window.BUILDING = {
       "source": "floor-3",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1204.0,
+        "x": 1210,
         "y": 793,
-        "width": 64.0,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "Ж",
         "kind": "toilet",
         "nodeId": "wc-east-3"
       },
@@ -6732,7 +6518,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-west-4",
-      "label": "Санузел · запад · 4 этаж",
+      "label": "Мужской туалет · 4 этаж",
       "floor": 4,
       "x": 758,
       "y": 834,
@@ -6741,11 +6527,11 @@ window.BUILDING = {
       "source": "floor-4",
       "doorStatus": "approximate",
       "rect": {
-        "x": 725.0,
+        "x": 732,
         "y": 801,
-        "width": 107.0,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "М",
         "kind": "toilet",
         "nodeId": "wc-west-4"
       },
@@ -6757,7 +6543,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-east-4",
-      "label": "Санузел · восток · 4 этаж",
+      "label": "Женский туалет · 4 этаж",
       "floor": 4,
       "x": 1235,
       "y": 834,
@@ -6766,11 +6552,11 @@ window.BUILDING = {
       "source": "floor-4",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1206.0,
+        "x": 1209,
         "y": 801,
-        "width": 73.5,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "Ж",
         "kind": "toilet",
         "nodeId": "wc-east-4"
       },
@@ -6782,7 +6568,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-west-5",
-      "label": "Санузел · запад · 5 этаж",
+      "label": "Мужской туалет · 5 этаж",
       "floor": 5,
       "x": 751,
       "y": 841,
@@ -6791,11 +6577,11 @@ window.BUILDING = {
       "source": "floor-5",
       "doorStatus": "approximate",
       "rect": {
-        "x": 698.5,
+        "x": 725,
         "y": 808,
-        "width": 83.0,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "М",
         "kind": "toilet",
         "nodeId": "wc-west-5"
       },
@@ -6807,7 +6593,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-east-5",
-      "label": "Санузел · восток · 5 этаж",
+      "label": "Женский туалет · 5 этаж",
       "floor": 5,
       "x": 1240,
       "y": 841,
@@ -6816,11 +6602,11 @@ window.BUILDING = {
       "source": "floor-5",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1209.0,
+        "x": 1214,
         "y": 808,
-        "width": 67.5,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "Ж",
         "kind": "toilet",
         "nodeId": "wc-east-5"
       },
@@ -6832,7 +6618,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-west-6",
-      "label": "Санузел · запад · 6 этаж",
+      "label": "Мужской туалет · 6 этаж",
       "floor": 6,
       "x": 741,
       "y": 850,
@@ -6841,11 +6627,11 @@ window.BUILDING = {
       "source": "floor-6",
       "doorStatus": "approximate",
       "rect": {
-        "x": 701.5,
+        "x": 715,
         "y": 817,
-        "width": 69.0,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "М",
         "kind": "toilet",
         "nodeId": "wc-west-6"
       },
@@ -6857,7 +6643,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-east-6",
-      "label": "Санузел · восток · 6 этаж",
+      "label": "Женский туалет · 6 этаж",
       "floor": 6,
       "x": 1242,
       "y": 850,
@@ -6866,11 +6652,11 @@ window.BUILDING = {
       "source": "floor-6",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1209.0,
+        "x": 1216,
         "y": 817,
-        "width": 71.5,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "Ж",
         "kind": "toilet",
         "nodeId": "wc-east-6"
       },
@@ -6882,7 +6668,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-west-7",
-      "label": "Санузел · запад · 7 этаж",
+      "label": "Мужской туалет · 7 этаж",
       "floor": 7,
       "x": 713,
       "y": 858,
@@ -6891,11 +6677,11 @@ window.BUILDING = {
       "source": "floor-7",
       "doorStatus": "approximate",
       "rect": {
-        "x": 654.5,
+        "x": 687,
         "y": 825,
-        "width": 99.5,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "М",
         "kind": "toilet",
         "nodeId": "wc-west-7"
       },
@@ -6907,7 +6693,7 @@ window.BUILDING = {
     },
     {
       "id": "wc-east-7",
-      "label": "Санузел · восток · 7 этаж",
+      "label": "Женский туалет · 7 этаж",
       "floor": 7,
       "x": 1254,
       "y": 858,
@@ -6916,11 +6702,11 @@ window.BUILDING = {
       "source": "floor-7",
       "doorStatus": "approximate",
       "rect": {
-        "x": 1219.5,
+        "x": 1228,
         "y": 825,
-        "width": 72.0,
+        "width": 52,
         "height": 66,
-        "label": "С/У",
+        "label": "Ж",
         "kind": "toilet",
         "nodeId": "wc-east-7"
       },
@@ -7165,7 +6951,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 546,
-      "y": 826,
+      "y": 816,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7185,7 +6971,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 1000,
-      "y": 430.0,
+      "y": 430,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7195,7 +6981,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 1000,
-      "y": 534.0,
+      "y": 534,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7215,7 +7001,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 1000,
-      "y": 677.0,
+      "y": 677,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7225,7 +7011,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 1000,
-      "y": 721.0,
+      "y": 721,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7235,7 +7021,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 1000,
-      "y": 774.0,
+      "y": 774,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7271,56 +7057,6 @@ window.BUILDING = {
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "door-128",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 503.0,
-      "y": 833,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-126",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 503.0,
-      "y": 910,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-117",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 590.0,
-      "y": 870,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-115",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 590.0,
-      "y": 918,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-113",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 678.0,
-      "y": 918,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
       "id": "door-111",
       "label": "Коридор",
       "floor": 1,
@@ -7331,90 +7067,10 @@ window.BUILDING = {
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "door-109",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 1170,
-      "y": 916,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-105",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 1314,
-      "y": 916,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-101",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 1473,
-      "y": 892,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-122",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 517,
-      "y": 967,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-124",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 638,
-      "y": 967,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-118",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 718,
-      "y": 967,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
       "id": "door-114",
       "label": "Коридор",
       "floor": 1,
       "x": 805,
-      "y": 967,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-110",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 1158,
-      "y": 967,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-104",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 1380,
       "y": 967,
       "kind": "corridor",
       "source": "floor-1",
@@ -7435,7 +7091,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 975,
-      "y": 430.0,
+      "y": 430,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7455,13 +7111,13 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 975,
-      "y": 721.0,
+      "y": 721,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "door-vtb-atm",
+      "id": "door-001",
       "label": "Коридор",
       "floor": 1,
       "x": 975,
@@ -7475,7 +7131,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 1025,
-      "y": 534.0,
+      "y": 534,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7485,7 +7141,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 1025,
-      "y": 774.0,
+      "y": 774,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7495,7 +7151,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 1,
       "x": 1025,
-      "y": 677.0,
+      "y": 677,
       "kind": "corridor",
       "source": "floor-1",
       "positionStatus": "reconstructed-vector-plan"
@@ -7514,7 +7170,7 @@ window.BUILDING = {
       "id": "c2-0",
       "label": "Коридор",
       "floor": 2,
-      "x": 497,
+      "x": 481.5,
       "y": 876,
       "kind": "corridor",
       "source": "floor-2",
@@ -7534,7 +7190,7 @@ window.BUILDING = {
       "id": "c2-2",
       "label": "Коридор",
       "floor": 2,
-      "x": 568,
+      "x": 593.5,
       "y": 876,
       "kind": "corridor",
       "source": "floor-2",
@@ -7544,7 +7200,7 @@ window.BUILDING = {
       "id": "c2-3",
       "label": "Коридор",
       "floor": 2,
-      "x": 587,
+      "x": 601.5,
       "y": 876,
       "kind": "corridor",
       "source": "floor-2",
@@ -7564,7 +7220,7 @@ window.BUILDING = {
       "id": "c2-5",
       "label": "Коридор",
       "floor": 2,
-      "x": 680,
+      "x": 695.75,
       "y": 876,
       "kind": "corridor",
       "source": "floor-2",
@@ -7751,21 +7407,11 @@ window.BUILDING = {
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "w2-0",
-      "label": "Коридор",
-      "floor": 2,
-      "x": 521,
-      "y": 613,
-      "kind": "corridor",
-      "source": "floor-2",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
       "id": "w2-1",
       "label": "Коридор",
       "floor": 2,
       "x": 521,
-      "y": 640.0,
+      "y": 640,
       "kind": "corridor",
       "source": "floor-2",
       "positionStatus": "reconstructed-vector-plan"
@@ -7785,7 +7431,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 2,
       "x": 521,
-      "y": 709.0,
+      "y": 709,
       "kind": "corridor",
       "source": "floor-2",
       "positionStatus": "reconstructed-vector-plan"
@@ -7801,21 +7447,11 @@ window.BUILDING = {
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "w2-5",
-      "label": "Коридор",
-      "floor": 2,
-      "x": 521,
-      "y": 781.625,
-      "kind": "corridor",
-      "source": "floor-2",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
       "id": "w2-6",
       "label": "Коридор",
       "floor": 2,
       "x": 521,
-      "y": 766.0,
+      "y": 766,
       "kind": "corridor",
       "source": "floor-2",
       "positionStatus": "reconstructed-vector-plan"
@@ -7844,8 +7480,8 @@ window.BUILDING = {
       "id": "door-226б",
       "label": "Коридор",
       "floor": 2,
-      "x": 541,
-      "y": 640.0,
+      "x": 521,
+      "y": 613,
       "kind": "corridor",
       "source": "floor-2",
       "positionStatus": "reconstructed-vector-plan"
@@ -7855,17 +7491,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 2,
       "x": 541,
-      "y": 709.0,
-      "kind": "corridor",
-      "source": "floor-2",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-224",
-      "label": "Коридор",
-      "floor": 2,
-      "x": 501,
-      "y": 781.625,
+      "y": 709,
       "kind": "corridor",
       "source": "floor-2",
       "positionStatus": "reconstructed-vector-plan"
@@ -7875,16 +7501,16 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 2,
       "x": 541,
-      "y": 766.0,
+      "y": 766,
       "kind": "corridor",
       "source": "floor-2",
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "door-215",
+      "id": "door-213",
       "label": "Коридор",
       "floor": 2,
-      "x": 568,
+      "x": 593.5,
       "y": 850,
       "kind": "corridor",
       "source": "floor-2",
@@ -7894,7 +7520,7 @@ window.BUILDING = {
       "id": "door-211",
       "label": "Коридор",
       "floor": 2,
-      "x": 680,
+      "x": 695.75,
       "y": 850,
       "kind": "corridor",
       "source": "floor-2",
@@ -7954,7 +7580,7 @@ window.BUILDING = {
       "id": "door-222",
       "label": "Коридор",
       "floor": 2,
-      "x": 497,
+      "x": 481.5,
       "y": 901,
       "kind": "corridor",
       "source": "floor-2",
@@ -7964,7 +7590,7 @@ window.BUILDING = {
       "id": "door-218",
       "label": "Коридор",
       "floor": 2,
-      "x": 587,
+      "x": 601.5,
       "y": 901,
       "kind": "corridor",
       "source": "floor-2",
@@ -8325,7 +7951,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 3,
       "x": 516,
-      "y": 639.0,
+      "y": 639,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8365,7 +7991,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 3,
       "x": 516,
-      "y": 775.0,
+      "y": 775,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8405,7 +8031,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 3,
       "x": 997,
-      "y": 665.0,
+      "y": 665,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8415,7 +8041,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 3,
       "x": 997,
-      "y": 717.0,
+      "y": 717,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8455,7 +8081,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 3,
       "x": 496,
-      "y": 639.0,
+      "y": 639,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8475,7 +8101,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 3,
       "x": 536,
-      "y": 639.0,
+      "y": 639,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8484,8 +8110,8 @@ window.BUILDING = {
       "id": "door-321",
       "label": "Коридор",
       "floor": 3,
-      "x": 536,
-      "y": 708.25,
+      "x": 538,
+      "y": 699.5,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8505,7 +8131,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 3,
       "x": 536,
-      "y": 775.0,
+      "y": 775,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8514,8 +8140,8 @@ window.BUILDING = {
       "id": "door-317",
       "label": "Коридор",
       "floor": 3,
-      "x": 557,
-      "y": 859,
+      "x": 540,
+      "y": 826,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8524,7 +8150,7 @@ window.BUILDING = {
       "id": "door-313",
       "label": "Коридор",
       "floor": 3,
-      "x": 670,
+      "x": 703,
       "y": 859,
       "kind": "corridor",
       "source": "floor-3",
@@ -8554,7 +8180,7 @@ window.BUILDING = {
       "id": "door-305",
       "label": "Коридор",
       "floor": 3,
-      "x": 1387,
+      "x": 1377.5,
       "y": 859,
       "kind": "corridor",
       "source": "floor-3",
@@ -8564,7 +8190,7 @@ window.BUILDING = {
       "id": "door-301",
       "label": "Коридор",
       "floor": 3,
-      "x": 1495,
+      "x": 1506.5,
       "y": 859,
       "kind": "corridor",
       "source": "floor-3",
@@ -8614,7 +8240,7 @@ window.BUILDING = {
       "id": "door-316",
       "label": "Коридор",
       "floor": 3,
-      "x": 795,
+      "x": 776.875,
       "y": 910,
       "kind": "corridor",
       "source": "floor-3",
@@ -8624,7 +8250,7 @@ window.BUILDING = {
       "id": "door-310",
       "label": "Коридор",
       "floor": 3,
-      "x": 1160,
+      "x": 1229,
       "y": 910,
       "kind": "corridor",
       "source": "floor-3",
@@ -8634,7 +8260,7 @@ window.BUILDING = {
       "id": "door-308",
       "label": "Коридор",
       "floor": 3,
-      "x": 1235,
+      "x": 1293,
       "y": 910,
       "kind": "corridor",
       "source": "floor-3",
@@ -8644,7 +8270,7 @@ window.BUILDING = {
       "id": "door-306",
       "label": "Коридор",
       "floor": 3,
-      "x": 1302,
+      "x": 1357,
       "y": 910,
       "kind": "corridor",
       "source": "floor-3",
@@ -8654,7 +8280,7 @@ window.BUILDING = {
       "id": "door-304",
       "label": "Коридор",
       "floor": 3,
-      "x": 1386,
+      "x": 1421,
       "y": 910,
       "kind": "corridor",
       "source": "floor-3",
@@ -8664,7 +8290,7 @@ window.BUILDING = {
       "id": "door-302",
       "label": "Коридор",
       "floor": 3,
-      "x": 1464,
+      "x": 1485,
       "y": 910,
       "kind": "corridor",
       "source": "floor-3",
@@ -8681,21 +8307,21 @@ window.BUILDING = {
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "door-20",
+      "id": "door-22",
       "label": "Коридор",
       "floor": 3,
       "x": 975,
-      "y": 717.0,
+      "y": 717,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "door-22а",
+      "id": "door-22-right",
       "label": "Коридор",
       "floor": 3,
       "x": 1019,
-      "y": 665.0,
+      "y": 665,
       "kind": "corridor",
       "source": "floor-3",
       "positionStatus": "reconstructed-vector-plan"
@@ -8995,7 +8621,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 4,
       "x": 504,
-      "y": 783.0,
+      "y": 783,
       "kind": "corridor",
       "source": "floor-4",
       "positionStatus": "reconstructed-vector-plan"
@@ -9034,8 +8660,8 @@ window.BUILDING = {
       "id": "door-428",
       "label": "Коридор",
       "floor": 4,
-      "x": 524,
-      "y": 686.25,
+      "x": 504,
+      "y": 631,
       "kind": "corridor",
       "source": "floor-4",
       "positionStatus": "reconstructed-vector-plan"
@@ -9055,7 +8681,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 4,
       "x": 524,
-      "y": 783.0,
+      "y": 783,
       "kind": "corridor",
       "source": "floor-4",
       "positionStatus": "reconstructed-vector-plan"
@@ -9064,7 +8690,7 @@ window.BUILDING = {
       "id": "door-415",
       "label": "Коридор",
       "floor": 4,
-      "x": 539,
+      "x": 550.25,
       "y": 867,
       "kind": "corridor",
       "source": "floor-4",
@@ -9114,7 +8740,7 @@ window.BUILDING = {
       "id": "door-403",
       "label": "Коридор",
       "floor": 4,
-      "x": 1420,
+      "x": 1407,
       "y": 867,
       "kind": "corridor",
       "source": "floor-4",
@@ -9144,7 +8770,7 @@ window.BUILDING = {
       "id": "door-420",
       "label": "Коридор",
       "floor": 4,
-      "x": 529,
+      "x": 535,
       "y": 918,
       "kind": "corridor",
       "source": "floor-4",
@@ -9154,7 +8780,7 @@ window.BUILDING = {
       "id": "door-416",
       "label": "Коридор",
       "floor": 4,
-      "x": 658,
+      "x": 687,
       "y": 918,
       "kind": "corridor",
       "source": "floor-4",
@@ -9164,7 +8790,7 @@ window.BUILDING = {
       "id": "door-412",
       "label": "Коридор",
       "floor": 4,
-      "x": 835,
+      "x": 839,
       "y": 918,
       "kind": "corridor",
       "source": "floor-4",
@@ -9564,8 +9190,8 @@ window.BUILDING = {
       "id": "door-530",
       "label": "Коридор",
       "floor": 5,
-      "x": 507,
-      "y": 685.5,
+      "x": 487,
+      "y": 629,
       "kind": "corridor",
       "source": "floor-5",
       "positionStatus": "reconstructed-vector-plan"
@@ -9594,7 +9220,7 @@ window.BUILDING = {
       "id": "door-517",
       "label": "Коридор",
       "floor": 5,
-      "x": 516,
+      "x": 540,
       "y": 874,
       "kind": "corridor",
       "source": "floor-5",
@@ -9604,7 +9230,7 @@ window.BUILDING = {
       "id": "door-513",
       "label": "Коридор",
       "floor": 5,
-      "x": 642,
+      "x": 664,
       "y": 874,
       "kind": "corridor",
       "source": "floor-5",
@@ -9635,26 +9261,6 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 5,
       "x": 1317,
-      "y": 874,
-      "kind": "corridor",
-      "source": "floor-5",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-505",
-      "label": "Коридор",
-      "floor": 5,
-      "x": 1405,
-      "y": 874,
-      "kind": "corridor",
-      "source": "floor-5",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-503",
-      "label": "Коридор",
-      "floor": 5,
-      "x": 1460,
       "y": 874,
       "kind": "corridor",
       "source": "floor-5",
@@ -9701,30 +9307,10 @@ window.BUILDING = {
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "door-516",
-      "label": "Коридор",
-      "floor": 5,
-      "x": 746,
-      "y": 925,
-      "kind": "corridor",
-      "source": "floor-5",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-514",
-      "label": "Коридор",
-      "floor": 5,
-      "x": 822,
-      "y": 925,
-      "kind": "corridor",
-      "source": "floor-5",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
       "id": "door-510",
       "label": "Коридор",
       "floor": 5,
-      "x": 1165,
+      "x": 1229,
       "y": 925,
       "kind": "corridor",
       "source": "floor-5",
@@ -9734,7 +9320,7 @@ window.BUILDING = {
       "id": "door-508",
       "label": "Коридор",
       "floor": 5,
-      "x": 1246,
+      "x": 1293,
       "y": 925,
       "kind": "corridor",
       "source": "floor-5",
@@ -9744,7 +9330,7 @@ window.BUILDING = {
       "id": "door-506",
       "label": "Коридор",
       "floor": 5,
-      "x": 1320,
+      "x": 1357,
       "y": 925,
       "kind": "corridor",
       "source": "floor-5",
@@ -9754,7 +9340,7 @@ window.BUILDING = {
       "id": "door-504",
       "label": "Коридор",
       "floor": 5,
-      "x": 1401,
+      "x": 1421,
       "y": 925,
       "kind": "corridor",
       "source": "floor-5",
@@ -10005,7 +9591,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 6,
       "x": 470,
-      "y": 687.0,
+      "y": 687,
       "kind": "corridor",
       "source": "floor-6",
       "positionStatus": "reconstructed-vector-plan"
@@ -10035,7 +9621,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 6,
       "x": 470,
-      "y": 794.0,
+      "y": 794,
       "kind": "corridor",
       "source": "floor-6",
       "positionStatus": "reconstructed-vector-plan"
@@ -10074,8 +9660,8 @@ window.BUILDING = {
       "id": "door-626",
       "label": "Коридор",
       "floor": 6,
-      "x": 490,
-      "y": 687.0,
+      "x": 470,
+      "y": 632,
       "kind": "corridor",
       "source": "floor-6",
       "positionStatus": "reconstructed-vector-plan"
@@ -10095,7 +9681,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 6,
       "x": 490,
-      "y": 794.0,
+      "y": 794,
       "kind": "corridor",
       "source": "floor-6",
       "positionStatus": "reconstructed-vector-plan"
@@ -10104,7 +9690,7 @@ window.BUILDING = {
       "id": "door-613",
       "label": "Коридор",
       "floor": 6,
-      "x": 495,
+      "x": 513.75,
       "y": 883,
       "kind": "corridor",
       "source": "floor-6",
@@ -10201,7 +9787,7 @@ window.BUILDING = {
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "door-614",
+      "id": "door-612",
       "label": "Коридор",
       "floor": 6,
       "x": 732,
@@ -10214,7 +9800,7 @@ window.BUILDING = {
       "id": "door-610",
       "label": "Коридор",
       "floor": 6,
-      "x": 1168,
+      "x": 1170,
       "y": 934,
       "kind": "corridor",
       "source": "floor-6",
@@ -10224,7 +9810,7 @@ window.BUILDING = {
       "id": "door-608",
       "label": "Коридор",
       "floor": 6,
-      "x": 1241,
+      "x": 1244,
       "y": 934,
       "kind": "corridor",
       "source": "floor-6",
@@ -10248,16 +9834,6 @@ window.BUILDING = {
       "y": 883,
       "kind": "corridor",
       "source": "floor-6",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "c7-0",
-      "label": "Коридор",
-      "floor": 7,
-      "x": 410,
-      "y": 917,
-      "kind": "corridor",
-      "source": "floor-7",
       "positionStatus": "reconstructed-vector-plan"
     },
     {
@@ -10555,7 +10131,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 7,
       "x": 445,
-      "y": 798.0,
+      "y": 798,
       "kind": "corridor",
       "source": "floor-7",
       "positionStatus": "reconstructed-vector-plan"
@@ -10594,8 +10170,8 @@ window.BUILDING = {
       "id": "door-734",
       "label": "Коридор",
       "floor": 7,
-      "x": 465,
-      "y": 622.5,
+      "x": 445,
+      "y": 589,
       "kind": "corridor",
       "source": "floor-7",
       "positionStatus": "reconstructed-vector-plan"
@@ -10614,8 +10190,8 @@ window.BUILDING = {
       "id": "door-728",
       "label": "Коридор",
       "floor": 7,
-      "x": 465,
-      "y": 704.875,
+      "x": 467,
+      "y": 699.125,
       "kind": "corridor",
       "source": "floor-7",
       "positionStatus": "reconstructed-vector-plan"
@@ -10634,8 +10210,8 @@ window.BUILDING = {
       "id": "door-724",
       "label": "Коридор",
       "floor": 7,
-      "x": 410,
-      "y": 891,
+      "x": 425,
+      "y": 874,
       "kind": "corridor",
       "source": "floor-7",
       "positionStatus": "reconstructed-vector-plan"
@@ -10645,7 +10221,7 @@ window.BUILDING = {
       "label": "Коридор",
       "floor": 7,
       "x": 465,
-      "y": 798.0,
+      "y": 798,
       "kind": "corridor",
       "source": "floor-7",
       "positionStatus": "reconstructed-vector-plan"
@@ -10654,7 +10230,7 @@ window.BUILDING = {
       "id": "door-715",
       "label": "Коридор",
       "floor": 7,
-      "x": 475,
+      "x": 500.25,
       "y": 891,
       "kind": "corridor",
       "source": "floor-7",
@@ -10701,26 +10277,6 @@ window.BUILDING = {
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "door-705",
-      "label": "Коридор",
-      "floor": 7,
-      "x": 1420,
-      "y": 891,
-      "kind": "corridor",
-      "source": "floor-7",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "door-703",
-      "label": "Коридор",
-      "floor": 7,
-      "x": 1486,
-      "y": 891,
-      "kind": "corridor",
-      "source": "floor-7",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
       "id": "door-701",
       "label": "Коридор",
       "floor": 7,
@@ -10734,8 +10290,8 @@ window.BUILDING = {
       "id": "door-722",
       "label": "Коридор",
       "floor": 7,
-      "x": 410,
-      "y": 942,
+      "x": 425,
+      "y": 920,
       "kind": "corridor",
       "source": "floor-7",
       "positionStatus": "reconstructed-vector-plan"
@@ -10744,7 +10300,7 @@ window.BUILDING = {
       "id": "door-720",
       "label": "Коридор",
       "floor": 7,
-      "x": 479,
+      "x": 481.5,
       "y": 942,
       "kind": "corridor",
       "source": "floor-7",
@@ -10754,7 +10310,7 @@ window.BUILDING = {
       "id": "door-716",
       "label": "Коридор",
       "floor": 7,
-      "x": 617,
+      "x": 629.5,
       "y": 942,
       "kind": "corridor",
       "source": "floor-7",
@@ -10841,56 +10397,6 @@ window.BUILDING = {
       "positionStatus": "reconstructed-vector-plan"
     },
     {
-      "id": "elbow-128",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 503.0,
-      "y": 806.5,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "elbow-126",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 503.0,
-      "y": 942,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "elbow-117",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 590.0,
-      "y": 942,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "elbow-115",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 590.0,
-      "y": 942,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
-      "id": "elbow-113",
-      "label": "Коридор",
-      "floor": 1,
-      "x": 678.0,
-      "y": 942,
-      "kind": "corridor",
-      "source": "floor-1",
-      "positionStatus": "reconstructed-vector-plan"
-    },
-    {
       "id": "sF4",
       "label": "Лестница центрального крыла",
       "floor": 4,
@@ -10911,6 +10417,2246 @@ window.BUILDING = {
       "shaft": "F",
       "source": "floor-5",
       "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "128",
+      "label": "Аудитория 9-128",
+      "floor": 1,
+      "x": 503,
+      "y": 816.5,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 470,
+        "y": 800,
+        "width": 66,
+        "height": 33,
+        "label": "128",
+        "kind": "room",
+        "nodeId": "128"
+      },
+      "door": {
+        "x": 536,
+        "y": 816.5,
+        "region": "west"
+      }
+    },
+    {
+      "id": "door-128",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 536,
+      "y": 816.5,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w1-j816.5",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 546,
+      "y": 816.5,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "126",
+      "label": "Аудитория 9-126",
+      "floor": 1,
+      "x": 503,
+      "y": 872.5,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 470,
+        "y": 835,
+        "width": 66,
+        "height": 75,
+        "label": "126",
+        "kind": "room",
+        "nodeId": "126"
+      },
+      "door": {
+        "x": 536,
+        "y": 872.5,
+        "region": "west"
+      }
+    },
+    {
+      "id": "door-126",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 536,
+      "y": 872.5,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w1-j872.5",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 546,
+      "y": 872.5,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "117",
+      "label": "Аудитория 9-117",
+      "floor": 1,
+      "x": 590,
+      "y": 851.5,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 558,
+        "y": 833,
+        "width": 64,
+        "height": 37,
+        "label": "117",
+        "kind": "room",
+        "nodeId": "117"
+      },
+      "door": {
+        "x": 558,
+        "y": 851.5,
+        "region": "west"
+      }
+    },
+    {
+      "id": "door-117",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 558,
+      "y": 851.5,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w1-j851.5",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 546,
+      "y": 851.5,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "hall-1",
+      "label": "ЗАЛ",
+      "floor": 1,
+      "x": 1473,
+      "y": 768.5,
+      "kind": "poi",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1411,
+        "y": 645,
+        "width": 124,
+        "height": 247,
+        "label": "ЗАЛ",
+        "kind": "hall",
+        "nodeId": "hall-1"
+      },
+      "door": {
+        "x": 1473,
+        "y": 892,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-hall-1",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1473,
+      "y": 892,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "115",
+      "label": "Аудитория 9-115",
+      "floor": 1,
+      "x": 584,
+      "y": 895,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 558,
+        "y": 872,
+        "width": 52,
+        "height": 46,
+        "label": "115",
+        "kind": "room",
+        "nodeId": "115"
+      },
+      "door": {
+        "x": 584,
+        "y": 918,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-115",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 584,
+      "y": 918,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j584",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 584,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "113",
+      "label": "Аудитория 9-113",
+      "floor": 1,
+      "x": 638,
+      "y": 895,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 612,
+        "y": 872,
+        "width": 52,
+        "height": 46,
+        "label": "113",
+        "kind": "room",
+        "nodeId": "113"
+      },
+      "door": {
+        "x": 638,
+        "y": 918,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-113",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 638,
+      "y": 918,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "111а",
+      "label": "Аудитория 9-111А",
+      "floor": 1,
+      "x": 692,
+      "y": 895,
+      "kind": "room",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 666,
+        "y": 872,
+        "width": 52,
+        "height": 46,
+        "label": "111А",
+        "kind": "room",
+        "nodeId": "111а"
+      },
+      "door": {
+        "x": 692,
+        "y": 918,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-111а",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 692,
+      "y": 918,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j692",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 692,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "109",
+      "label": "Аудитория 9-109",
+      "floor": 1,
+      "x": 1161,
+      "y": 893,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1135,
+        "y": 870,
+        "width": 52,
+        "height": 46,
+        "label": "109",
+        "kind": "room",
+        "nodeId": "109"
+      },
+      "door": {
+        "x": 1161,
+        "y": 916,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-109",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1161,
+      "y": 916,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1161",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1161,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "105",
+      "label": "Аудитория 9-105",
+      "floor": 1,
+      "x": 1289,
+      "y": 893,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1263,
+        "y": 870,
+        "width": 52,
+        "height": 46,
+        "label": "105",
+        "kind": "room",
+        "nodeId": "105"
+      },
+      "door": {
+        "x": 1289,
+        "y": 916,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-105",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1289,
+      "y": 916,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1289",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1289,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "103",
+      "label": "Аудитория 9-103",
+      "floor": 1,
+      "x": 1345,
+      "y": 893,
+      "kind": "room",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1319,
+        "y": 870,
+        "width": 52,
+        "height": 46,
+        "label": "103",
+        "kind": "room",
+        "nodeId": "103"
+      },
+      "door": {
+        "x": 1345,
+        "y": 916,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-103",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1345,
+      "y": 916,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1345",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1345,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1207",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1207,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "wc-f-1",
+      "label": "Женский туалет · 1 этаж",
+      "floor": 1,
+      "x": 1225,
+      "y": 883,
+      "kind": "poi",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1199,
+        "y": 850,
+        "width": 52,
+        "height": 66,
+        "label": "Ж",
+        "kind": "toilet",
+        "nodeId": "wc-f-1"
+      },
+      "door": {
+        "x": 1225,
+        "y": 916,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-wc-f-1",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1225,
+      "y": 916,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1225",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1225,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "122",
+      "label": "Аудитория 9-122",
+      "floor": 1,
+      "x": 500,
+      "y": 990,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 474,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "122",
+        "kind": "room",
+        "nodeId": "122"
+      },
+      "door": {
+        "x": 500,
+        "y": 967,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-122",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 500,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j500",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 500,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "124",
+      "label": "Аудитория 9-124",
+      "floor": 1,
+      "x": 556,
+      "y": 990,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 530,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "124",
+        "kind": "room",
+        "nodeId": "124"
+      },
+      "door": {
+        "x": 556,
+        "y": 967,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-124",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 556,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j556",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 556,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "120",
+      "label": "Аудитория 9-120",
+      "floor": 1,
+      "x": 612,
+      "y": 990,
+      "kind": "room",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 586,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "120",
+        "kind": "room",
+        "nodeId": "120"
+      },
+      "door": {
+        "x": 612,
+        "y": 967,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-120",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 612,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j612",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 612,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "118",
+      "label": "Аудитория 9-118",
+      "floor": 1,
+      "x": 668,
+      "y": 990,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 642,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "118",
+        "kind": "room",
+        "nodeId": "118"
+      },
+      "door": {
+        "x": 668,
+        "y": 967,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-118",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 668,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j668",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 668,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "116",
+      "label": "Аудитория 9-116",
+      "floor": 1,
+      "x": 724,
+      "y": 990,
+      "kind": "room",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 698,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "116",
+        "kind": "room",
+        "nodeId": "116"
+      },
+      "door": {
+        "x": 724,
+        "y": 967,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-116",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 724,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j724",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 724,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "112",
+      "label": "Аудитория 9-112",
+      "floor": 1,
+      "x": 1161,
+      "y": 990,
+      "kind": "room",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1135,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "112",
+        "kind": "room",
+        "nodeId": "112"
+      },
+      "door": {
+        "x": 1161,
+        "y": 967,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-112",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1161,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "110",
+      "label": "Аудитория 9-110",
+      "floor": 1,
+      "x": 1217,
+      "y": 990,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1191,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "110",
+        "kind": "room",
+        "nodeId": "110"
+      },
+      "door": {
+        "x": 1217,
+        "y": 967,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-110",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1217,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1217",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1217,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "108",
+      "label": "Аудитория 9-108",
+      "floor": 1,
+      "x": 1273,
+      "y": 990,
+      "kind": "room",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1247,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "108",
+        "kind": "room",
+        "nodeId": "108"
+      },
+      "door": {
+        "x": 1273,
+        "y": 967,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-108",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1273,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1273",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1273,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "106",
+      "label": "Аудитория 9-106",
+      "floor": 1,
+      "x": 1329,
+      "y": 990,
+      "kind": "room",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1303,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "106",
+        "kind": "room",
+        "nodeId": "106"
+      },
+      "door": {
+        "x": 1329,
+        "y": 967,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-106",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1329,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1329",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1329,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "104а",
+      "label": "Аудитория 9-104А",
+      "floor": 1,
+      "x": 1385,
+      "y": 990,
+      "kind": "room",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1359,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "104А",
+        "kind": "room",
+        "nodeId": "104а"
+      },
+      "door": {
+        "x": 1385,
+        "y": 967,
+        "region": "main"
+      },
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed"
+    },
+    {
+      "id": "door-104а",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1385,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1385",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1385,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "104",
+      "label": "Аудитория 9-104",
+      "floor": 1,
+      "x": 1441,
+      "y": 990,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-1",
+      "existenceStatus": "visible-label",
+      "floorStatus": "screenshot-and-number",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1415,
+        "y": 967,
+        "width": 52,
+        "height": 46,
+        "label": "104",
+        "kind": "room",
+        "nodeId": "104"
+      },
+      "door": {
+        "x": 1441,
+        "y": 967,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-104",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1441,
+      "y": 967,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c1-j1441",
+      "label": "Коридор",
+      "floor": 1,
+      "x": 1441,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-1",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "220",
+      "label": "Аудитория 9-220",
+      "floor": 2,
+      "x": 541.5,
+      "y": 934,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-2",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 514,
+        "y": 901,
+        "width": 55,
+        "height": 66,
+        "label": "220",
+        "kind": "room",
+        "nodeId": "220"
+      },
+      "door": {
+        "x": 541.5,
+        "y": 901,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-220",
+      "label": "Коридор",
+      "floor": 2,
+      "x": 541.5,
+      "y": 901,
+      "kind": "corridor",
+      "source": "floor-2",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c2-j220",
+      "label": "Коридор",
+      "floor": 2,
+      "x": 541.5,
+      "y": 876,
+      "kind": "corridor",
+      "source": "floor-2",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w2-j643",
+      "label": "Коридор",
+      "floor": 2,
+      "x": 521,
+      "y": 643,
+      "kind": "corridor",
+      "source": "floor-2",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c2-j1535",
+      "label": "Коридор",
+      "floor": 2,
+      "x": 1535,
+      "y": 876,
+      "kind": "corridor",
+      "source": "floor-2",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w3-j826",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 516,
+      "y": 826,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "315",
+      "label": "Аудитория 9-315",
+      "floor": 3,
+      "x": 637,
+      "y": 826,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-3",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 606,
+        "y": 793,
+        "width": 62,
+        "height": 66,
+        "label": "315",
+        "kind": "room",
+        "nodeId": "315"
+      },
+      "door": {
+        "x": 637,
+        "y": 859,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-315",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 637,
+      "y": 859,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j637",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 637,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j703",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 703,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "311",
+      "label": "Аудитория 9-311",
+      "floor": 3,
+      "x": 835,
+      "y": 826,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-3",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 795,
+        "y": 793,
+        "width": 80,
+        "height": 66,
+        "label": "311",
+        "kind": "room",
+        "nodeId": "311"
+      },
+      "door": {
+        "x": 835,
+        "y": 859,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-311",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 835,
+      "y": 859,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j835",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 835,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j776.875",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 776.875,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "314",
+      "label": "Аудитория 9-314",
+      "floor": 3,
+      "x": 839.625,
+      "y": 943,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-3",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 810.25,
+        "y": 910,
+        "width": 58.75,
+        "height": 66,
+        "label": "314",
+        "kind": "room",
+        "nodeId": "314"
+      },
+      "door": {
+        "x": 839.625,
+        "y": 910,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-314",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 839.625,
+      "y": 910,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j839.625",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 839.625,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1377.5",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1377.5,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "303",
+      "label": "Аудитория 9-303",
+      "floor": 3,
+      "x": 1442,
+      "y": 826,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-3",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1412,
+        "y": 793,
+        "width": 60,
+        "height": 66,
+        "label": "303",
+        "kind": "room",
+        "nodeId": "303"
+      },
+      "door": {
+        "x": 1442,
+        "y": 859,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-303",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1442,
+      "y": 859,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1442",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1442,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1506.5",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1506.5,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "312",
+      "label": "Аудитория 9-312",
+      "floor": 3,
+      "x": 1165,
+      "y": 943,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-3",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1135,
+        "y": 910,
+        "width": 60,
+        "height": 66,
+        "label": "312",
+        "kind": "room",
+        "nodeId": "312"
+      },
+      "door": {
+        "x": 1165,
+        "y": 910,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-312",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1165,
+      "y": 910,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1165",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1165,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1229",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1229,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1293",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1293,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1357",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1357,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1421",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1421,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1485",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1485,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w3-j699.5",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 516,
+      "y": 699.5,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w3-j743",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 516,
+      "y": 743,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c3-j1539",
+      "label": "Коридор",
+      "floor": 3,
+      "x": 1539,
+      "y": 885,
+      "kind": "corridor",
+      "source": "floor-3",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j550.25",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 550.25,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "volkova-office-4",
+      "label": "Зам. кафедры Волкова Е. М.",
+      "floor": 4,
+      "x": 831.5,
+      "y": 826,
+      "kind": "poi",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-4",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 788,
+        "y": 785,
+        "width": 87,
+        "height": 82,
+        "label": "Зам. кафедры Волкова Е. М.",
+        "kind": "room",
+        "nodeId": "volkova-office-4"
+      },
+      "door": {
+        "x": 831.5,
+        "y": 867,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-volkova-office-4",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 831.5,
+      "y": 867,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j831.5",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 831.5,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j535",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 535,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "418",
+      "label": "Аудитория 9-418",
+      "floor": 4,
+      "x": 611,
+      "y": 951,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-4",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 575.5,
+        "y": 918,
+        "width": 71,
+        "height": 66,
+        "label": "418",
+        "kind": "room",
+        "nodeId": "418"
+      },
+      "door": {
+        "x": 611,
+        "y": 918,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-418",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 611,
+      "y": 918,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j611",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 611,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j687",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 687,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "414",
+      "label": "Аудитория 9-414",
+      "floor": 4,
+      "x": 763,
+      "y": 951,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-4",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 727.5,
+        "y": 918,
+        "width": 71,
+        "height": 66,
+        "label": "414",
+        "kind": "room",
+        "nodeId": "414"
+      },
+      "door": {
+        "x": 763,
+        "y": 918,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-414",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 763,
+      "y": 918,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j763",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 763,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j839",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 839,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j1407",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 1407,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "402",
+      "label": "Аудитория 9-402",
+      "floor": 4,
+      "x": 1479,
+      "y": 951,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-4",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1444,
+        "y": 918,
+        "width": 70,
+        "height": 66,
+        "label": "402",
+        "kind": "room",
+        "nodeId": "402"
+      },
+      "door": {
+        "x": 1479,
+        "y": 918,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-402",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 1479,
+      "y": 918,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j1479",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 1479,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c4-j1538",
+      "label": "Коридор",
+      "floor": 4,
+      "x": 1538,
+      "y": 893,
+      "kind": "corridor",
+      "source": "floor-4",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c5-j540",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 540,
+      "y": 900,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "515",
+      "label": "Аудитория 9-515",
+      "floor": 5,
+      "x": 602,
+      "y": 841,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-5",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 573,
+        "y": 808,
+        "width": 58,
+        "height": 66,
+        "label": "515",
+        "kind": "room",
+        "nodeId": "515"
+      },
+      "door": {
+        "x": 602,
+        "y": 874,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-515",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 602,
+      "y": 874,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c5-j602",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 602,
+      "y": 900,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c5-j664",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 664,
+      "y": 900,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "512",
+      "label": "Аудитория 9-512",
+      "floor": 5,
+      "x": 1165,
+      "y": 958,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-5",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1135,
+        "y": 925,
+        "width": 60,
+        "height": 66,
+        "label": "512",
+        "kind": "room",
+        "nodeId": "512"
+      },
+      "door": {
+        "x": 1165,
+        "y": 925,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-512",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 1165,
+      "y": 925,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c5-j1229",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 1229,
+      "y": 900,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c5-j1293",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 1293,
+      "y": 900,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c5-j1357",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 1357,
+      "y": 900,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c5-j1421",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 1421,
+      "y": 900,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "502",
+      "label": "Аудитория 9-502",
+      "floor": 5,
+      "x": 1485,
+      "y": 958,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-5",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1455,
+        "y": 925,
+        "width": 60,
+        "height": 66,
+        "label": "502",
+        "kind": "room",
+        "nodeId": "502"
+      },
+      "door": {
+        "x": 1485,
+        "y": 925,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-502",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 1485,
+      "y": 925,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c5-j1485",
+      "label": "Коридор",
+      "floor": 5,
+      "x": 1485,
+      "y": 900,
+      "kind": "corridor",
+      "source": "floor-5",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c6-j513.75",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 513.75,
+      "y": 909,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c6-j1170",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 1170,
+      "y": 909,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c6-j1244",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 1244,
+      "y": 909,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "606",
+      "label": "Аудитория 9-606",
+      "floor": 6,
+      "x": 1318,
+      "y": 967,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-6",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1283,
+        "y": 934,
+        "width": 70,
+        "height": 66,
+        "label": "606",
+        "kind": "room",
+        "nodeId": "606"
+      },
+      "door": {
+        "x": 1318,
+        "y": 934,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-606",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 1318,
+      "y": 934,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c6-j1318",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 1318,
+      "y": 909,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "604",
+      "label": "Аудитория 9-604",
+      "floor": 6,
+      "x": 1392,
+      "y": 967,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-6",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1357,
+        "y": 934,
+        "width": 70,
+        "height": 66,
+        "label": "604",
+        "kind": "room",
+        "nodeId": "604"
+      },
+      "door": {
+        "x": 1392,
+        "y": 934,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-604",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 1392,
+      "y": 934,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c6-j1392",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 1392,
+      "y": 909,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "602",
+      "label": "Аудитория 9-602",
+      "floor": 6,
+      "x": 1466,
+      "y": 967,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-6",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1431,
+        "y": 934,
+        "width": 70,
+        "height": 66,
+        "label": "602",
+        "kind": "room",
+        "nodeId": "602"
+      },
+      "door": {
+        "x": 1466,
+        "y": 934,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-602",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 1466,
+      "y": 934,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c6-j1466",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 1466,
+      "y": 909,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c6-j1539",
+      "label": "Коридор",
+      "floor": 6,
+      "x": 1539,
+      "y": 909,
+      "kind": "corridor",
+      "source": "floor-6",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c7-j500.25",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 500.25,
+      "y": 917,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c7-j481.5",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 481.5,
+      "y": 917,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "718",
+      "label": "Аудитория 9-718",
+      "floor": 7,
+      "x": 555.5,
+      "y": 975,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-7",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 520.5,
+        "y": 942,
+        "width": 70,
+        "height": 66,
+        "label": "718",
+        "kind": "room",
+        "nodeId": "718"
+      },
+      "door": {
+        "x": 555.5,
+        "y": 942,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-718",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 555.5,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c7-j555.5",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 555.5,
+      "y": 917,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c7-j629.5",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 629.5,
+      "y": 917,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "702",
+      "label": "Аудитория 9-702",
+      "floor": 7,
+      "x": 1492.5,
+      "y": 975,
+      "kind": "room",
+      "positionStatus": "reconstructed-vector-plan",
+      "source": "floor-7",
+      "existenceStatus": "user-confirmed",
+      "floorStatus": "user-confirmed",
+      "doorStatus": "approximate",
+      "rect": {
+        "x": 1463,
+        "y": 942,
+        "width": 59,
+        "height": 66,
+        "label": "702",
+        "kind": "room",
+        "nodeId": "702"
+      },
+      "door": {
+        "x": 1492.5,
+        "y": 942,
+        "region": "main"
+      }
+    },
+    {
+      "id": "door-702",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 1492.5,
+      "y": 942,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c7-j1492.5",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 1492.5,
+      "y": 917,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "c7-j1546",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 1546,
+      "y": 917,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w7-j699.125",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 445,
+      "y": 699.125,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w7-j756",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 445,
+      "y": 756,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w7-j874",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 445,
+      "y": 874,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
+    },
+    {
+      "id": "w7-j920",
+      "label": "Коридор",
+      "floor": 7,
+      "x": 445,
+      "y": 920,
+      "kind": "corridor",
+      "source": "floor-7",
+      "positionStatus": "reconstructed-vector-plan"
     }
   ],
   "edges": [
@@ -10919,140 +12665,77 @@ window.BUILDING = {
       "b": "c1-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 9.0
+      "weight": 9
     },
     {
       "a": "c1-1",
       "b": "c1-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 29.0
-    },
-    {
-      "a": "c1-2",
-      "b": "c1-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 35.0
-    },
-    {
-      "a": "c1-3",
-      "b": "c1-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 6.0
-    },
-    {
-      "a": "c1-4",
-      "b": "c1-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 51.0
+      "weight": 29
     },
     {
       "a": "c1-5",
       "b": "c1-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 12.0
-    },
-    {
-      "a": "c1-6",
-      "b": "c1-7",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 68.0
-    },
-    {
-      "a": "c1-7",
-      "b": "c1-8",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 70.0
+      "weight": 12
     },
     {
       "a": "c1-8",
       "b": "c1-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 17.0
+      "weight": 17
     },
     {
       "a": "c1-9",
       "b": "c1-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 34.0
+      "weight": 34
     },
     {
       "a": "c1-10",
       "b": "c1-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 61.0
+      "weight": 61
     },
     {
       "a": "c1-11",
       "b": "c1-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 100.0
+      "weight": 100
     },
     {
       "a": "c1-12",
       "b": "c1-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 105.0
+      "weight": 105
     },
     {
       "a": "c1-13",
       "b": "c1-14",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 53.0
-    },
-    {
-      "a": "c1-14",
-      "b": "c1-15",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 12.0
-    },
-    {
-      "a": "c1-15",
-      "b": "c1-16",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 144.0
-    },
-    {
-      "a": "c1-16",
-      "b": "c1-17",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 66.0
-    },
-    {
-      "a": "c1-17",
-      "b": "c1-18",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 93.0
+      "weight": 53
     },
     {
       "a": "c1-18",
       "b": "c1-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 42.0
+      "weight": 42
     },
     {
       "a": "w1-0",
       "b": "w1-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 7.0
+      "weight": 7
     },
     {
       "a": "w1-1",
@@ -11066,28 +12749,21 @@ window.BUILDING = {
       "b": "w1-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 19.5
-    },
-    {
-      "a": "w1-3",
-      "b": "w1-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 116.0
+      "weight": 9.5
     },
     {
       "a": "w1-4",
       "b": "c1-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "b1-0",
       "b": "b1-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 104.0
+      "weight": 104
     },
     {
       "a": "b1-1",
@@ -11108,14 +12784,14 @@ window.BUILDING = {
       "b": "b1-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 44.0
+      "weight": 44
     },
     {
       "a": "b1-4",
       "b": "b1-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 53.0
+      "weight": 53
     },
     {
       "a": "b1-5",
@@ -11136,273 +12812,91 @@ window.BUILDING = {
       "b": "c1-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "130",
       "b": "door-130",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 54.0
+      "weight": 54
     },
     {
       "a": "door-130",
       "b": "w1-0",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
-    },
-    {
-      "a": "128",
-      "b": "door-128",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 16.5
-    },
-    {
-      "a": "door-128",
-      "b": "elbow-128",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.5
-    },
-    {
-      "a": "126",
-      "b": "door-126",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 37.5
-    },
-    {
-      "a": "door-126",
-      "b": "elbow-126",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 32.0
-    },
-    {
-      "a": "117",
-      "b": "door-117",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 18.5
-    },
-    {
-      "a": "door-117",
-      "b": "elbow-117",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 72.0
-    },
-    {
-      "a": "115",
-      "b": "door-115",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 22.0
-    },
-    {
-      "a": "door-115",
-      "b": "elbow-115",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 24.0
-    },
-    {
-      "a": "113",
-      "b": "door-113",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 26.0
-    },
-    {
-      "a": "door-113",
-      "b": "elbow-113",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 24.0
+      "weight": 0
     },
     {
       "a": "111",
       "b": "door-111",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-111",
       "b": "c1-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "109",
-      "b": "door-109",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-109",
-      "b": "c1-15",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "105",
-      "b": "door-105",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-105",
-      "b": "c1-16",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "101",
-      "b": "door-101",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 123.5
-    },
-    {
-      "a": "door-101",
-      "b": "c1-18",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 50.0
-    },
-    {
-      "a": "122",
-      "b": "door-122",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-122",
-      "b": "c1-1",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "124",
-      "b": "door-124",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-124",
-      "b": "c1-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "118",
-      "b": "door-118",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-118",
-      "b": "c1-7",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 26
     },
     {
       "a": "114",
       "b": "door-114",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-114",
       "b": "c1-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "110",
-      "b": "door-110",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-110",
-      "b": "c1-14",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "104",
-      "b": "door-104",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-104",
-      "b": "c1-17",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "sW1",
       "b": "w1-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 42.0
+      "weight": 42
     },
     {
       "a": "sC1",
       "b": "c1-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 42.0
+      "weight": 42
     },
     {
       "a": "sD1",
       "b": "c1-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "sE1",
       "b": "c1-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 61.0
+      "weight": 61
     },
     {
       "a": "entrance",
       "b": "door-entrance",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "door-entrance",
       "b": "c1-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 76.0
+      "weight": 76
     },
     {
       "a": "cloakroom",
@@ -11416,7 +12910,7 @@ window.BUILDING = {
       "b": "b1-0",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "passes",
@@ -11430,7 +12924,7 @@ window.BUILDING = {
       "b": "b1-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "sber-atm",
@@ -11444,21 +12938,21 @@ window.BUILDING = {
       "b": "b1-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
-      "a": "vtb-atm",
-      "b": "door-vtb-atm",
+      "a": "001",
+      "b": "door-001",
       "kind": "door",
       "status": "door-needs-survey",
       "weight": 36.5
     },
     {
-      "a": "door-vtb-atm",
+      "a": "door-001",
       "b": "b1-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "coffee",
@@ -11472,7 +12966,7 @@ window.BUILDING = {
       "b": "b1-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "buffet",
@@ -11486,7 +12980,7 @@ window.BUILDING = {
       "b": "b1-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "007",
@@ -11500,196 +12994,175 @@ window.BUILDING = {
       "b": "b1-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "wc-west-1",
       "b": "door-wc-west-1",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-west-1",
       "b": "c1-8",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "c2-0",
       "b": "c2-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 24.0
-    },
-    {
-      "a": "c2-1",
-      "b": "c2-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 47.0
+      "weight": 39.5
     },
     {
       "a": "c2-2",
       "b": "c2-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 19.0
+      "weight": 8
     },
     {
       "a": "c2-3",
       "b": "c2-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 88.0
+      "weight": 73.5
     },
     {
       "a": "c2-4",
       "b": "c2-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 5.0
+      "weight": 20.75
     },
     {
       "a": "c2-5",
       "b": "c2-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 91.0
+      "weight": 75.25
     },
     {
       "a": "c2-6",
       "b": "c2-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 4.0
+      "weight": 4
     },
     {
       "a": "c2-7",
       "b": "c2-8",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 51.0
+      "weight": 51
     },
     {
       "a": "c2-8",
       "b": "c2-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 19.0
+      "weight": 19
     },
     {
       "a": "c2-9",
       "b": "c2-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 55.0
+      "weight": 55
     },
     {
       "a": "c2-10",
       "b": "c2-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 100.0
+      "weight": 100
     },
     {
       "a": "c2-11",
       "b": "c2-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 105.0
+      "weight": 105
     },
     {
       "a": "c2-12",
       "b": "c2-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 40.0
+      "weight": 40
     },
     {
       "a": "c2-13",
       "b": "c2-14",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 18.0
+      "weight": 18
     },
     {
       "a": "c2-14",
       "b": "c2-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 63.0
+      "weight": 63
     },
     {
       "a": "c2-15",
       "b": "c2-16",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 4.0
+      "weight": 4
     },
     {
       "a": "c2-16",
       "b": "c2-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 60.0
+      "weight": 60
     },
     {
       "a": "c2-17",
       "b": "c2-18",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 12.0
+      "weight": 12
     },
     {
       "a": "c2-18",
       "b": "c2-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 70.0
+      "weight": 70
     },
     {
       "a": "c2-19",
       "b": "c2-20",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 8.0
+      "weight": 8
     },
     {
       "a": "c2-20",
       "b": "c2-21",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 88.0
+      "weight": 88
     },
     {
       "a": "c2-21",
       "b": "c2-22",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 7.0
+      "weight": 7
     },
     {
       "a": "c2-22",
       "b": "c2-23",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 40.0
-    },
-    {
-      "a": "w2-0",
-      "b": "w2-1",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 27.0
-    },
-    {
-      "a": "w2-1",
-      "b": "w2-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 38.5
+      "weight": 40
     },
     {
       "a": "w2-2",
@@ -11703,189 +13176,154 @@ window.BUILDING = {
       "b": "w2-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 41.0
-    },
-    {
-      "a": "w2-4",
-      "b": "w2-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 31.625
-    },
-    {
-      "a": "w2-5",
-      "b": "w2-6",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 15.625
+      "weight": 41
     },
     {
       "a": "w2-6",
       "b": "w2-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 110.0
+      "weight": 110
     },
     {
       "a": "w2-7",
       "b": "c2-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "226а",
       "b": "door-226а",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-226а",
       "b": "w2-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "226б",
       "b": "door-226б",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
-    },
-    {
-      "a": "door-226б",
-      "b": "w2-1",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 35
     },
     {
       "a": "226в",
       "b": "door-226в",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-226в",
       "b": "w2-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "224",
-      "b": "door-224",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 38.0
-    },
-    {
-      "a": "door-224",
-      "b": "w2-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "217",
       "b": "door-217",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-217",
       "b": "w2-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
-      "a": "215",
-      "b": "door-215",
+      "a": "213",
+      "b": "door-213",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
-      "a": "door-215",
+      "a": "door-213",
       "b": "c2-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "211",
       "b": "door-211",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-211",
       "b": "c2-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "209",
       "b": "door-209",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-209",
       "b": "c2-8",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "207",
       "b": "door-207",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-207",
       "b": "c2-14",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "205",
       "b": "door-205",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-205",
       "b": "c2-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "203",
       "b": "door-203",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-203",
       "b": "c2-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "201",
@@ -11899,385 +13337,287 @@ window.BUILDING = {
       "b": "c2-22",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 50.0
+      "weight": 50
     },
     {
       "a": "222",
       "b": "door-222",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-222",
       "b": "c2-0",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "218",
       "b": "door-218",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-218",
       "b": "c2-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "216",
       "b": "door-216",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-216",
       "b": "c2-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "214",
       "b": "door-214",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-214",
       "b": "c2-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "212",
       "b": "door-212",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-212",
       "b": "c2-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "210",
       "b": "door-210",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-210",
       "b": "c2-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "208",
       "b": "door-208",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-208",
       "b": "c2-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "206",
       "b": "door-206",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-206",
       "b": "c2-18",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "204",
       "b": "door-204",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-204",
       "b": "c2-20",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "202",
       "b": "door-202",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-202",
       "b": "c2-21",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "sW2",
-      "b": "w2-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 50.0
+      "weight": 25
     },
     {
       "a": "sC2",
       "b": "c2-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 42.0
+      "weight": 42
     },
     {
       "a": "sD2",
       "b": "c2-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 38.0
-    },
-    {
-      "a": "sE2",
-      "b": "c2-23",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 61.0
+      "weight": 38
     },
     {
       "a": "dining",
       "b": "door-dining",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 85.0
+      "weight": 85
     },
     {
       "a": "door-dining",
       "b": "c2-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 76.0
+      "weight": 76
     },
     {
       "a": "wc-west-2",
       "b": "door-wc-west-2",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-west-2",
       "b": "c2-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "wc-east-2",
       "b": "door-wc-east-2",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-east-2",
       "b": "c2-16",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "c3-0",
       "b": "c3-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 46.0
+      "weight": 46
     },
     {
       "a": "c3-1",
       "b": "c3-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "c3-2",
       "b": "c3-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 21.0
+      "weight": 21
     },
     {
       "a": "c3-3",
       "b": "c3-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 54.0
-    },
-    {
-      "a": "c3-4",
-      "b": "c3-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 59.0
+      "weight": 54
     },
     {
       "a": "c3-5",
       "b": "c3-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "c3-6",
-      "b": "c3-7",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 69.0
-    },
-    {
-      "a": "c3-7",
-      "b": "c3-8",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 30.0
-    },
-    {
-      "a": "c3-8",
-      "b": "c3-9",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 105.0
+      "weight": 26
     },
     {
       "a": "c3-9",
       "b": "c3-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 100.0
+      "weight": 100
     },
     {
       "a": "c3-10",
       "b": "c3-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 105.0
+      "weight": 105
     },
     {
       "a": "c3-11",
       "b": "c3-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 55.0
-    },
-    {
-      "a": "c3-12",
-      "b": "c3-13",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 8.0
-    },
-    {
-      "a": "c3-13",
-      "b": "c3-14",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 67.0
+      "weight": 55
     },
     {
       "a": "c3-14",
       "b": "c3-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 1.0
-    },
-    {
-      "a": "c3-15",
-      "b": "c3-16",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 66.0
+      "weight": 1
     },
     {
       "a": "c3-16",
       "b": "c3-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 2.0
-    },
-    {
-      "a": "c3-17",
-      "b": "c3-18",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 82.0
+      "weight": 2
     },
     {
       "a": "c3-18",
       "b": "c3-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 1.0
-    },
-    {
-      "a": "c3-19",
-      "b": "c3-20",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 77.0
-    },
-    {
-      "a": "c3-20",
-      "b": "c3-21",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 31.0
-    },
-    {
-      "a": "c3-21",
-      "b": "c3-22",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 1
     },
     {
       "a": "w3-0",
       "b": "w3-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 27.0
-    },
-    {
-      "a": "w3-1",
-      "b": "w3-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 69.25
+      "weight": 27
     },
     {
       "a": "w3-2",
@@ -12287,18 +13627,11 @@ window.BUILDING = {
       "weight": 3.25
     },
     {
-      "a": "w3-3",
-      "b": "w3-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 38.5
-    },
-    {
       "a": "w3-4",
       "b": "w3-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "w3-5",
@@ -12308,32 +13641,25 @@ window.BUILDING = {
       "weight": 21.625
     },
     {
-      "a": "w3-6",
-      "b": "w3-7",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 88.375
-    },
-    {
       "a": "w3-7",
       "b": "c3-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "b3-0",
       "b": "b3-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 90.0
+      "weight": 90
     },
     {
       "a": "b3-1",
       "b": "b3-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 52.0
+      "weight": 52
     },
     {
       "a": "b3-2",
@@ -12354,350 +13680,182 @@ window.BUILDING = {
       "b": "branch-foot-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "branch-foot-3",
       "b": "c3-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 3.0
+      "weight": 3
     },
     {
       "a": "330",
       "b": "door-330",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-330",
       "b": "w3-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "328",
       "b": "door-328",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-328",
       "b": "w3-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "323",
       "b": "door-323",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-323",
       "b": "w3-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "321",
-      "b": "door-321",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 38.0
-    },
-    {
-      "a": "door-321",
-      "b": "w3-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "326",
       "b": "door-326",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-326",
       "b": "w3-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "319",
       "b": "door-319",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-319",
       "b": "w3-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "317",
-      "b": "door-317",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-317",
-      "b": "c3-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "313",
-      "b": "door-313",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-313",
-      "b": "c3-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 20
     },
     {
       "a": "309",
       "b": "door-309",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-309",
       "b": "c3-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "307",
       "b": "door-307",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-307",
       "b": "c3-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "305",
-      "b": "door-305",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-305",
-      "b": "c3-19",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "301",
-      "b": "door-301",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-301",
-      "b": "c3-21",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "324",
       "b": "door-324",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-324",
       "b": "c3-0",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "322",
       "b": "door-322",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-322",
       "b": "c3-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "320",
       "b": "door-320",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-320",
       "b": "c3-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "318",
       "b": "door-318",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-318",
       "b": "c3-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "316",
-      "b": "door-316",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-316",
-      "b": "c3-8",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "310",
-      "b": "door-310",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-310",
-      "b": "c3-12",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "308",
-      "b": "door-308",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-308",
-      "b": "c3-14",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "306",
-      "b": "door-306",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-306",
-      "b": "c3-16",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "304",
-      "b": "door-304",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-304",
-      "b": "c3-18",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "302",
-      "b": "door-302",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-302",
-      "b": "c3-20",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "sW3",
-      "b": "w3-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 50.0
+      "weight": 25
     },
     {
       "a": "sC3",
       "b": "c3-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 42.0
+      "weight": 42
     },
     {
       "a": "sD3",
       "b": "c3-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 38.0
-    },
-    {
-      "a": "sE3",
-      "b": "c3-22",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 61.0
+      "weight": 38
     },
     {
       "a": "internet-institute",
@@ -12711,35 +13869,35 @@ window.BUILDING = {
       "b": "b3-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 22.0
+      "weight": 22
     },
     {
-      "a": "20",
-      "b": "door-20",
+      "a": "22",
+      "b": "door-22",
       "kind": "door",
       "status": "door-needs-survey",
       "weight": 47.5
     },
     {
-      "a": "door-20",
+      "a": "door-22",
       "b": "b3-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 22.0
+      "weight": 22
     },
     {
-      "a": "22а",
-      "b": "door-22а",
+      "a": "22-right",
+      "b": "door-22-right",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
-      "a": "door-22а",
+      "a": "door-22-right",
       "b": "b3-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 22.0
+      "weight": 22
     },
     {
       "a": "hall-3",
@@ -12753,182 +13911,126 @@ window.BUILDING = {
       "b": "b3-0",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "wc-west-3",
       "b": "door-wc-west-3",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-west-3",
       "b": "c3-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "wc-east-3",
       "b": "door-wc-east-3",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-east-3",
       "b": "c3-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "c4-0",
       "b": "c4-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "c4-1",
       "b": "c4-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "c4-2",
-      "b": "c4-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 10.0
-    },
-    {
-      "a": "c4-3",
-      "b": "c4-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 71.0
-    },
-    {
-      "a": "c4-4",
-      "b": "c4-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 48.0
-    },
-    {
-      "a": "c4-5",
-      "b": "c4-6",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 30.0
+      "weight": 25
     },
     {
       "a": "c4-6",
       "b": "c4-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 70.0
-    },
-    {
-      "a": "c4-7",
-      "b": "c4-8",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 77.0
-    },
-    {
-      "a": "c4-8",
-      "b": "c4-9",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 65.0
+      "weight": 70
     },
     {
       "a": "c4-9",
       "b": "c4-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 100.0
+      "weight": 100
     },
     {
       "a": "c4-10",
       "b": "c4-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 105.0
+      "weight": 105
     },
     {
       "a": "c4-11",
       "b": "c4-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 51.0
+      "weight": 51
     },
     {
       "a": "c4-12",
       "b": "c4-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 17.0
+      "weight": 17
     },
     {
       "a": "c4-13",
       "b": "c4-14",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 57.0
+      "weight": 57
     },
     {
       "a": "c4-14",
       "b": "c4-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 5.0
+      "weight": 5
     },
     {
       "a": "c4-15",
       "b": "c4-16",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 76.0
+      "weight": 76
     },
     {
       "a": "c4-16",
       "b": "c4-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 17.0
+      "weight": 17
     },
     {
       "a": "c4-17",
       "b": "c4-18",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 69.0
-    },
-    {
-      "a": "c4-18",
-      "b": "c4-19",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 23.0
-    },
-    {
-      "a": "c4-19",
-      "b": "c4-20",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 84.0
+      "weight": 69
     },
     {
       "a": "c4-20",
       "b": "c4-21",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 11.0
+      "weight": 11
     },
     {
       "a": "w4-0",
@@ -12956,7 +14058,7 @@ window.BUILDING = {
       "b": "w4-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "w4-4",
@@ -12977,301 +14079,210 @@ window.BUILDING = {
       "b": "c4-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "426",
       "b": "door-426",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-426",
       "b": "w4-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "428",
-      "b": "door-428",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 38.0
-    },
-    {
-      "a": "door-428",
-      "b": "w4-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "424",
       "b": "door-424",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-424",
       "b": "w4-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "417",
       "b": "door-417",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-417",
       "b": "w4-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "415",
-      "b": "door-415",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-415",
-      "b": "c4-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 20
     },
     {
       "a": "413",
       "b": "door-413",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-413",
       "b": "c4-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "413а",
       "b": "door-413а",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-413а",
       "b": "c4-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "407а",
       "b": "door-407а",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-407а",
       "b": "c4-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "407",
       "b": "door-407",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-407",
       "b": "c4-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "403",
-      "b": "door-403",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-403",
-      "b": "c4-19",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "401",
       "b": "door-401",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 99.0
+      "weight": 99
     },
     {
       "a": "door-401",
       "b": "c4-20",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 50.0
+      "weight": 50
     },
     {
       "a": "422",
       "b": "door-422",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-422",
       "b": "c4-0",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "420",
-      "b": "door-420",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-420",
-      "b": "c4-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "416",
-      "b": "door-416",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-416",
-      "b": "c4-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "412",
-      "b": "door-412",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-412",
-      "b": "c4-8",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "410",
       "b": "door-410",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-410",
       "b": "c4-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "408",
       "b": "door-408",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-408",
       "b": "c4-14",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "406",
       "b": "door-406",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-406",
       "b": "c4-16",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "404",
       "b": "door-404",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-404",
       "b": "c4-18",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "sW4",
       "b": "w4-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 50.0
+      "weight": 50
     },
     {
       "a": "sC4",
       "b": "c4-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 42.0
+      "weight": 42
     },
     {
       "a": "sD4",
       "b": "c4-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 38.0
-    },
-    {
-      "a": "sE4",
-      "b": "c4-21",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 61.0
+      "weight": 38
     },
     {
       "a": "foyer-4",
@@ -13285,7 +14296,7 @@ window.BUILDING = {
       "b": "c4-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 85.0
+      "weight": 85
     },
     {
       "a": "hall-4",
@@ -13306,182 +14317,133 @@ window.BUILDING = {
       "b": "door-wc-west-4",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-west-4",
       "b": "c4-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "wc-east-4",
       "b": "door-wc-east-4",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-east-4",
       "b": "c4-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "c5-0",
       "b": "c5-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 45.0
+      "weight": 45
     },
     {
       "a": "c5-1",
       "b": "c5-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 12.0
+      "weight": 12
     },
     {
       "a": "c5-2",
       "b": "c5-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 17.0
-    },
-    {
-      "a": "c5-3",
-      "b": "c5-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 126.0
-    },
-    {
-      "a": "c5-4",
-      "b": "c5-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 104.0
+      "weight": 17
     },
     {
       "a": "c5-5",
       "b": "c5-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 5.0
+      "weight": 5
     },
     {
       "a": "c5-6",
       "b": "c5-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 65.0
+      "weight": 65
     },
     {
       "a": "c5-7",
       "b": "c5-8",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 6.0
+      "weight": 6
     },
     {
       "a": "c5-8",
       "b": "c5-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 78.0
+      "weight": 78
     },
     {
       "a": "c5-9",
       "b": "c5-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 100.0
+      "weight": 100
     },
     {
       "a": "c5-10",
       "b": "c5-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 105.0
+      "weight": 105
     },
     {
       "a": "c5-11",
       "b": "c5-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 60.0
+      "weight": 60
     },
     {
       "a": "c5-12",
       "b": "c5-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 9.0
-    },
-    {
-      "a": "c5-13",
-      "b": "c5-14",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 66.0
+      "weight": 9
     },
     {
       "a": "c5-14",
       "b": "c5-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 6.0
-    },
-    {
-      "a": "c5-15",
-      "b": "c5-16",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 71.0
+      "weight": 6
     },
     {
       "a": "c5-16",
       "b": "c5-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 3.0
-    },
-    {
-      "a": "c5-17",
-      "b": "c5-18",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 81.0
+      "weight": 3
     },
     {
       "a": "c5-18",
       "b": "c5-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 4.0
-    },
-    {
-      "a": "c5-19",
-      "b": "c5-20",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 55.0
-    },
-    {
-      "a": "c5-20",
-      "b": "c5-21",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 55.0
+      "weight": 4
     },
     {
       "a": "c5-21",
       "b": "c5-22",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 24.0
+      "weight": 24
     },
     {
       "a": "w5-0",
@@ -13530,511 +14492,315 @@ window.BUILDING = {
       "b": "c5-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "528",
       "b": "door-528",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-528",
       "b": "w5-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "530",
-      "b": "door-530",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 38.0
-    },
-    {
-      "a": "door-530",
-      "b": "w5-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "526",
       "b": "door-526",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-526",
       "b": "w5-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "519",
       "b": "door-519",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-519",
       "b": "w5-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "517",
-      "b": "door-517",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-517",
-      "b": "c5-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "513",
-      "b": "door-513",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-513",
-      "b": "c5-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 20
     },
     {
       "a": "511",
       "b": "door-511",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-511",
       "b": "c5-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "509",
       "b": "door-509",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-509",
       "b": "c5-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "507",
       "b": "door-507",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-507",
       "b": "c5-16",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "505",
-      "b": "door-505",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-505",
-      "b": "c5-19",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "503",
-      "b": "door-503",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-503",
-      "b": "c5-20",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "501",
       "b": "door-501",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-501",
       "b": "c5-22",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "524",
       "b": "door-524",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-524",
       "b": "c5-0",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "522",
       "b": "door-522",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-522",
       "b": "c5-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "518",
       "b": "door-518",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-518",
       "b": "c5-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "516",
-      "b": "door-516",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-516",
-      "b": "c5-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "514",
-      "b": "door-514",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-514",
-      "b": "c5-8",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "510",
-      "b": "door-510",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-510",
-      "b": "c5-12",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "508",
-      "b": "door-508",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-508",
-      "b": "c5-15",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "506",
-      "b": "door-506",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-506",
-      "b": "c5-17",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "504",
-      "b": "door-504",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-504",
-      "b": "c5-18",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "sW5",
       "b": "w5-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 50.0
+      "weight": 50
     },
     {
       "a": "sC5",
       "b": "c5-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 42.0
+      "weight": 42
     },
     {
       "a": "sD5",
       "b": "c5-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 38.0
-    },
-    {
-      "a": "sE5",
-      "b": "c5-21",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 61.0
+      "weight": 38
     },
     {
       "a": "museum",
       "b": "door-museum",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 87.0
+      "weight": 87
     },
     {
       "a": "door-museum",
       "b": "c5-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 91.0
+      "weight": 91
     },
     {
       "a": "wc-west-5",
       "b": "door-wc-west-5",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-west-5",
       "b": "c5-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "wc-east-5",
       "b": "door-wc-east-5",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-east-5",
       "b": "c5-14",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "c6-0",
       "b": "c6-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "c6-1",
       "b": "c6-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "c6-2",
-      "b": "c6-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 81.0
+      "weight": 25
     },
     {
       "a": "c6-3",
       "b": "c6-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 64.0
+      "weight": 64
     },
     {
       "a": "c6-4",
       "b": "c6-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 18.0
+      "weight": 18
     },
     {
       "a": "c6-5",
       "b": "c6-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 74.0
+      "weight": 74
     },
     {
       "a": "c6-6",
       "b": "c6-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 9.0
+      "weight": 9
     },
     {
       "a": "c6-7",
       "b": "c6-8",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 63.0
+      "weight": 63
     },
     {
       "a": "c6-8",
       "b": "c6-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 96.0
+      "weight": 96
     },
     {
       "a": "c6-9",
       "b": "c6-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 100.0
+      "weight": 100
     },
     {
       "a": "c6-10",
       "b": "c6-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 105.0
+      "weight": 105
     },
     {
       "a": "c6-11",
       "b": "c6-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 63.0
-    },
-    {
-      "a": "c6-12",
-      "b": "c6-13",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 4.0
+      "weight": 63
     },
     {
       "a": "c6-13",
       "b": "c6-14",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 69.0
+      "weight": 69
     },
     {
       "a": "c6-14",
       "b": "c6-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 1.0
-    },
-    {
-      "a": "c6-15",
-      "b": "c6-16",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 81.0
-    },
-    {
-      "a": "c6-16",
-      "b": "c6-17",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 87.0
-    },
-    {
-      "a": "c6-17",
-      "b": "c6-18",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 105.0
+      "weight": 1
     },
     {
       "a": "c6-18",
       "b": "c6-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 15.0
+      "weight": 15
     },
     {
       "a": "w6-0",
       "b": "w6-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 43.0
+      "weight": 43
     },
     {
       "a": "w6-1",
@@ -14055,7 +14821,7 @@ window.BUILDING = {
       "b": "w6-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 44.0
+      "weight": 44
     },
     {
       "a": "w6-4",
@@ -14076,462 +14842,364 @@ window.BUILDING = {
       "b": "c6-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "624",
       "b": "door-624",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-624",
       "b": "w6-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "626",
-      "b": "door-626",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 38.0
-    },
-    {
-      "a": "door-626",
-      "b": "w6-1",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "622",
       "b": "door-622",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-622",
       "b": "w6-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "615",
       "b": "door-615",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-615",
       "b": "w6-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "613",
-      "b": "door-613",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-613",
-      "b": "c6-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 20
     },
     {
       "a": "611",
       "b": "door-611",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-611",
       "b": "c6-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "611а",
       "b": "door-611а",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-611а",
       "b": "c6-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "609",
       "b": "door-609",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-609",
       "b": "c6-8",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "607",
       "b": "door-607",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-607",
       "b": "c6-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "605",
       "b": "door-605",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-605",
       "b": "c6-16",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "603",
       "b": "door-603",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-603",
       "b": "c6-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "601",
       "b": "door-601",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 107.0
+      "weight": 107
     },
     {
       "a": "door-601",
       "b": "c6-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 50.0
+      "weight": 50
     },
     {
       "a": "620",
       "b": "door-620",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-620",
       "b": "c6-0",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "616",
       "b": "door-616",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-616",
       "b": "c6-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
-      "a": "614",
-      "b": "door-614",
+      "a": "612",
+      "b": "door-612",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
-      "a": "door-614",
+      "a": "door-612",
       "b": "c6-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "610",
-      "b": "door-610",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-610",
-      "b": "c6-12",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "608",
-      "b": "door-608",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-608",
-      "b": "c6-14",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "sW6",
       "b": "w6-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 50.0
+      "weight": 50
     },
     {
       "a": "sC6",
       "b": "c6-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 42.0
+      "weight": 42
     },
     {
       "a": "sD6",
       "b": "c6-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 38.0
-    },
-    {
-      "a": "sE6",
-      "b": "c6-18",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 61.0
+      "weight": 38
     },
     {
       "a": "wc-west-6",
       "b": "door-wc-west-6",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-west-6",
       "b": "c6-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "wc-east-6",
       "b": "door-wc-east-6",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-east-6",
       "b": "c6-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "c7-0",
-      "b": "c7-1",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 35.0
+      "weight": 26
     },
     {
       "a": "c7-1",
       "b": "c7-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 30.0
+      "weight": 30
     },
     {
       "a": "c7-2",
       "b": "c7-3",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 4.0
-    },
-    {
-      "a": "c7-3",
-      "b": "c7-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 113.0
+      "weight": 4
     },
     {
       "a": "c7-4",
       "b": "c7-5",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "c7-5",
-      "b": "c7-6",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 96.0
+      "weight": 25
     },
     {
       "a": "c7-6",
       "b": "c7-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 6.0
+      "weight": 6
     },
     {
       "a": "c7-7",
       "b": "c7-8",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 80.0
+      "weight": 80
     },
     {
       "a": "c7-8",
       "b": "c7-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 15.0
+      "weight": 15
     },
     {
       "a": "c7-9",
       "b": "c7-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 86.0
+      "weight": 86
     },
     {
       "a": "c7-10",
       "b": "c7-11",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 100.0
+      "weight": 100
     },
     {
       "a": "c7-11",
       "b": "c7-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 105.0
+      "weight": 105
     },
     {
       "a": "c7-12",
       "b": "c7-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 69.0
+      "weight": 69
     },
     {
       "a": "c7-13",
       "b": "c7-14",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 7.0
+      "weight": 7
     },
     {
       "a": "c7-14",
       "b": "c7-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 69.0
+      "weight": 69
     },
     {
       "a": "c7-15",
       "b": "c7-16",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 4.0
+      "weight": 4
     },
     {
       "a": "c7-16",
       "b": "c7-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 79.0
+      "weight": 79
     },
     {
       "a": "c7-17",
       "b": "c7-18",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 3.0
+      "weight": 3
     },
     {
       "a": "c7-18",
       "b": "c7-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 80.0
+      "weight": 80
     },
     {
       "a": "c7-19",
       "b": "c7-20",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 4.0
+      "weight": 4
     },
     {
       "a": "c7-20",
       "b": "c7-21",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 66.0
-    },
-    {
-      "a": "c7-21",
-      "b": "c7-22",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 29.0
-    },
-    {
-      "a": "c7-22",
-      "b": "c7-23",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 44.0
+      "weight": 66
     },
     {
       "a": "w7-0",
@@ -14548,13 +15216,6 @@ window.BUILDING = {
       "weight": 39.75
     },
     {
-      "a": "w7-2",
-      "b": "w7-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 42.625
-    },
-    {
       "a": "w7-3",
       "b": "w7-4",
       "kind": "corridor",
@@ -14569,13 +15230,6 @@ window.BUILDING = {
       "weight": 9.94
     },
     {
-      "a": "w7-5",
-      "b": "w7-6",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 48.0
-    },
-    {
       "a": "w7-6",
       "b": "w7-7",
       "kind": "corridor",
@@ -14583,410 +15237,263 @@ window.BUILDING = {
       "weight": 15.515
     },
     {
-      "a": "w7-7",
-      "b": "w7-8",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 103.485
-    },
-    {
       "a": "w7-8",
       "b": "c7-1",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 0.0
+      "weight": 0
     },
     {
       "a": "732",
       "b": "door-732",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-732",
       "b": "w7-2",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "734",
-      "b": "door-734",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 38.0
-    },
-    {
-      "a": "door-734",
-      "b": "w7-1",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "730",
       "b": "door-730",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-730",
       "b": "w7-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "728",
-      "b": "door-728",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 38.0
-    },
-    {
-      "a": "door-728",
-      "b": "w7-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 20.0
+      "weight": 20
     },
     {
       "a": "726",
       "b": "door-726",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-726",
       "b": "w7-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "724",
-      "b": "door-724",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-724",
-      "b": "c7-0",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 20
     },
     {
       "a": "717",
       "b": "door-717",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 38.0
+      "weight": 38
     },
     {
       "a": "door-717",
       "b": "w7-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 20.0
-    },
-    {
-      "a": "715",
-      "b": "door-715",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-715",
-      "b": "c7-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 20
     },
     {
       "a": "713",
       "b": "door-713",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-713",
       "b": "c7-4",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "711",
       "b": "door-711",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-711",
       "b": "c7-8",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "709",
       "b": "door-709",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-709",
       "b": "c7-14",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "707",
       "b": "door-707",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-707",
       "b": "c7-17",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "705",
-      "b": "door-705",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-705",
-      "b": "c7-20",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "703",
-      "b": "door-703",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-703",
-      "b": "c7-21",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "701",
       "b": "door-701",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-701",
       "b": "c7-23",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
-    },
-    {
-      "a": "722",
-      "b": "door-722",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-722",
-      "b": "c7-0",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "720",
-      "b": "door-720",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-720",
-      "b": "c7-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "716",
-      "b": "door-716",
-      "kind": "door",
-      "status": "door-needs-survey",
-      "weight": 33.0
-    },
-    {
-      "a": "door-716",
-      "b": "c7-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 26
     },
     {
       "a": "714",
       "b": "door-714",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-714",
       "b": "c7-7",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "712",
       "b": "door-712",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-712",
       "b": "c7-9",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "710",
       "b": "door-710",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-710",
       "b": "c7-13",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "708",
       "b": "door-708",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-708",
       "b": "c7-15",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "706",
       "b": "door-706",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-706",
       "b": "c7-18",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
+      "weight": 25
     },
     {
       "a": "704",
       "b": "door-704",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-704",
       "b": "c7-19",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 25.0
-    },
-    {
-      "a": "sW7",
-      "b": "w7-5",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 50.0
+      "weight": 25
     },
     {
       "a": "sC7",
       "b": "c7-10",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 42.0
+      "weight": 42
     },
     {
       "a": "sD7",
       "b": "c7-12",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 38.0
-    },
-    {
-      "a": "sE7",
-      "b": "c7-22",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 61.0
+      "weight": 38
     },
     {
       "a": "wc-west-7",
       "b": "door-wc-west-7",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-west-7",
       "b": "c7-6",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "wc-east-7",
       "b": "door-wc-east-7",
       "kind": "door",
       "status": "door-needs-survey",
-      "weight": 33.0
+      "weight": 33
     },
     {
       "a": "door-wc-east-7",
       "b": "c7-16",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 26.0
+      "weight": 26
     },
     {
       "a": "sW1",
@@ -15157,41 +15664,6 @@ window.BUILDING = {
       "weight": 190
     },
     {
-      "a": "elbow-128",
-      "b": "w1-2",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 43.0
-    },
-    {
-      "a": "elbow-126",
-      "b": "c1-0",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 5.0
-    },
-    {
-      "a": "elbow-117",
-      "b": "c1-4",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 3.0
-    },
-    {
-      "a": "elbow-115",
-      "b": "c1-3",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 9.0
-    },
-    {
-      "a": "elbow-113",
-      "b": "c1-6",
-      "kind": "corridor",
-      "status": "inferred-from-visible-plan",
-      "weight": 28.0
-    },
-    {
       "a": "sF4",
       "b": "foyer-4",
       "kind": "corridor",
@@ -15203,7 +15675,7 @@ window.BUILDING = {
       "b": "museum",
       "kind": "corridor",
       "status": "inferred-from-visible-plan",
-      "weight": 60.0
+      "weight": 60
     },
     {
       "a": "sF4",
@@ -15211,6 +15683,2036 @@ window.BUILDING = {
       "weight": 190,
       "kind": "stairs",
       "status": "vertical-connection-needs-survey"
+    },
+    {
+      "a": "128",
+      "b": "door-128",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "w1-3",
+      "b": "w1-j816.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 0.5
+    },
+    {
+      "a": "door-128",
+      "b": "w1-j816.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 10
+    },
+    {
+      "a": "126",
+      "b": "door-126",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "w1-j872.5",
+      "b": "w1-4",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 69.5
+    },
+    {
+      "a": "door-126",
+      "b": "w1-j872.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 10
+    },
+    {
+      "a": "117",
+      "b": "door-117",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 32
+    },
+    {
+      "a": "w1-j816.5",
+      "b": "w1-j851.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 35
+    },
+    {
+      "a": "w1-j851.5",
+      "b": "w1-j872.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 21
+    },
+    {
+      "a": "door-117",
+      "b": "w1-j851.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 12
+    },
+    {
+      "a": "hall-1",
+      "b": "door-hall-1",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 123.5
+    },
+    {
+      "a": "door-hall-1",
+      "b": "c1-18",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 50
+    },
+    {
+      "a": "115",
+      "b": "door-115",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-3",
+      "b": "c1-j584",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 3
+    },
+    {
+      "a": "c1-j584",
+      "b": "c1-4",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 3
+    },
+    {
+      "a": "door-115",
+      "b": "c1-j584",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 24
+    },
+    {
+      "a": "113",
+      "b": "door-113",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "door-113",
+      "b": "c1-5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 24
+    },
+    {
+      "a": "111а",
+      "b": "door-111а",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-j692",
+      "b": "c1-7",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "door-111а",
+      "b": "c1-j692",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 24
+    },
+    {
+      "a": "109",
+      "b": "door-109",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-14",
+      "b": "c1-j1161",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 3
+    },
+    {
+      "a": "c1-j1161",
+      "b": "c1-15",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 9
+    },
+    {
+      "a": "door-109",
+      "b": "c1-j1161",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "105",
+      "b": "door-105",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-j1289",
+      "b": "c1-16",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "door-105",
+      "b": "c1-j1289",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "103",
+      "b": "door-103",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-j1345",
+      "b": "c1-17",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 35
+    },
+    {
+      "a": "door-103",
+      "b": "c1-j1345",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "c1-15",
+      "b": "c1-j1207",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 37
+    },
+    {
+      "a": "wc-f-1",
+      "b": "door-wc-f-1",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "door-wc-f-1",
+      "b": "c1-j1225",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "122",
+      "b": "door-122",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-j500",
+      "b": "c1-0",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 8
+    },
+    {
+      "a": "door-122",
+      "b": "c1-j500",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "124",
+      "b": "door-124",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-2",
+      "b": "c1-j556",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 10
+    },
+    {
+      "a": "c1-j556",
+      "b": "c1-3",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "door-124",
+      "b": "c1-j556",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "120",
+      "b": "door-120",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-4",
+      "b": "c1-j612",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "c1-j612",
+      "b": "c1-5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "door-120",
+      "b": "c1-j612",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "118",
+      "b": "door-118",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-6",
+      "b": "c1-j668",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 18
+    },
+    {
+      "a": "c1-j668",
+      "b": "c1-j692",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 24
+    },
+    {
+      "a": "door-118",
+      "b": "c1-j668",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "116",
+      "b": "door-116",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-7",
+      "b": "c1-j724",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 6
+    },
+    {
+      "a": "c1-j724",
+      "b": "c1-8",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 64
+    },
+    {
+      "a": "door-116",
+      "b": "c1-j724",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "112",
+      "b": "door-112",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "door-112",
+      "b": "c1-j1161",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "110",
+      "b": "door-110",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-j1207",
+      "b": "c1-j1217",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 10
+    },
+    {
+      "a": "c1-j1217",
+      "b": "c1-j1225",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 8
+    },
+    {
+      "a": "door-110",
+      "b": "c1-j1217",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "108",
+      "b": "door-108",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-j1225",
+      "b": "c1-j1273",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 48
+    },
+    {
+      "a": "c1-j1273",
+      "b": "c1-j1289",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 16
+    },
+    {
+      "a": "door-108",
+      "b": "c1-j1273",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "106",
+      "b": "door-106",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-16",
+      "b": "c1-j1329",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 15
+    },
+    {
+      "a": "c1-j1329",
+      "b": "c1-j1345",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 16
+    },
+    {
+      "a": "door-106",
+      "b": "c1-j1329",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "104а",
+      "b": "door-104а",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-17",
+      "b": "c1-j1385",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 5
+    },
+    {
+      "a": "door-104а",
+      "b": "c1-j1385",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "104",
+      "b": "door-104",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 23
+    },
+    {
+      "a": "c1-j1385",
+      "b": "c1-j1441",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 56
+    },
+    {
+      "a": "c1-j1441",
+      "b": "c1-18",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 32
+    },
+    {
+      "a": "door-104",
+      "b": "c1-j1441",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "door-226б",
+      "b": "w2-1",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 27
+    },
+    {
+      "a": "w2-4",
+      "b": "w2-6",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 16
+    },
+    {
+      "a": "c2-1",
+      "b": "c2-j220",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 20.5
+    },
+    {
+      "a": "c2-j220",
+      "b": "c2-2",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 52
+    },
+    {
+      "a": "220",
+      "b": "door-220",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "door-220",
+      "b": "c2-j220",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "w2-1",
+      "b": "w2-j643",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 3
+    },
+    {
+      "a": "w2-j643",
+      "b": "w2-2",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 35.5
+    },
+    {
+      "a": "w2-j643",
+      "b": "sW2",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 42
+    },
+    {
+      "a": "c2-23",
+      "b": "c2-j1535",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 20
+    },
+    {
+      "a": "c2-j1535",
+      "b": "sE2",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 61
+    },
+    {
+      "a": "317",
+      "b": "door-317",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 31
+    },
+    {
+      "a": "w3-6",
+      "b": "w3-j826",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 29.375
+    },
+    {
+      "a": "w3-j826",
+      "b": "w3-7",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 59
+    },
+    {
+      "a": "door-317",
+      "b": "w3-j826",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 24
+    },
+    {
+      "a": "315",
+      "b": "door-315",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-4",
+      "b": "c3-j637",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "c3-j637",
+      "b": "c3-5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 33
+    },
+    {
+      "a": "door-315",
+      "b": "c3-j637",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "313",
+      "b": "door-313",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-6",
+      "b": "c3-j703",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 7
+    },
+    {
+      "a": "c3-j703",
+      "b": "c3-7",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 62
+    },
+    {
+      "a": "door-313",
+      "b": "c3-j703",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "311",
+      "b": "door-311",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-8",
+      "b": "c3-j835",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 40
+    },
+    {
+      "a": "door-311",
+      "b": "c3-j835",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "316",
+      "b": "door-316",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-7",
+      "b": "c3-j776.875",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 11.875
+    },
+    {
+      "a": "c3-j776.875",
+      "b": "c3-8",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 18.125
+    },
+    {
+      "a": "door-316",
+      "b": "c3-j776.875",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "314",
+      "b": "door-314",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-j835",
+      "b": "c3-j839.625",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 4.625
+    },
+    {
+      "a": "c3-j839.625",
+      "b": "c3-9",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 60.375
+    },
+    {
+      "a": "door-314",
+      "b": "c3-j839.625",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "305",
+      "b": "door-305",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-j1377.5",
+      "b": "c3-18",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 8.5
+    },
+    {
+      "a": "door-305",
+      "b": "c3-j1377.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "303",
+      "b": "door-303",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-j1442",
+      "b": "c3-20",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 22
+    },
+    {
+      "a": "door-303",
+      "b": "c3-j1442",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "301",
+      "b": "door-301",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-21",
+      "b": "c3-j1506.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 11.5
+    },
+    {
+      "a": "c3-j1506.5",
+      "b": "c3-22",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 8.5
+    },
+    {
+      "a": "door-301",
+      "b": "c3-j1506.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "312",
+      "b": "door-312",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-12",
+      "b": "c3-j1165",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 5
+    },
+    {
+      "a": "c3-j1165",
+      "b": "c3-13",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 3
+    },
+    {
+      "a": "door-312",
+      "b": "c3-j1165",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "310",
+      "b": "door-310",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-13",
+      "b": "c3-j1229",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 61
+    },
+    {
+      "a": "c3-j1229",
+      "b": "c3-14",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 6
+    },
+    {
+      "a": "door-310",
+      "b": "c3-j1229",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "308",
+      "b": "door-308",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-15",
+      "b": "c3-j1293",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 57
+    },
+    {
+      "a": "c3-j1293",
+      "b": "c3-16",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 9
+    },
+    {
+      "a": "door-308",
+      "b": "c3-j1293",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "306",
+      "b": "door-306",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-17",
+      "b": "c3-j1357",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 53
+    },
+    {
+      "a": "c3-j1357",
+      "b": "c3-j1377.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 20.5
+    },
+    {
+      "a": "door-306",
+      "b": "c3-j1357",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "304",
+      "b": "door-304",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-19",
+      "b": "c3-j1421",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 34
+    },
+    {
+      "a": "c3-j1421",
+      "b": "c3-j1442",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 21
+    },
+    {
+      "a": "door-304",
+      "b": "c3-j1421",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "302",
+      "b": "door-302",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c3-20",
+      "b": "c3-j1485",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 21
+    },
+    {
+      "a": "c3-j1485",
+      "b": "c3-21",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 10
+    },
+    {
+      "a": "door-302",
+      "b": "c3-j1485",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "321",
+      "b": "door-321",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 36
+    },
+    {
+      "a": "w3-1",
+      "b": "w3-j699.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 60.5
+    },
+    {
+      "a": "w3-j699.5",
+      "b": "w3-2",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 8.75
+    },
+    {
+      "a": "door-321",
+      "b": "w3-j699.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 22
+    },
+    {
+      "a": "w3-3",
+      "b": "w3-j743",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 31.5
+    },
+    {
+      "a": "w3-j743",
+      "b": "w3-4",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 7
+    },
+    {
+      "a": "sW3",
+      "b": "w3-j743",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 50
+    },
+    {
+      "a": "c3-22",
+      "b": "c3-j1539",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 24
+    },
+    {
+      "a": "sE3",
+      "b": "c3-j1539",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 61
+    },
+    {
+      "a": "428",
+      "b": "door-428",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 49.25
+    },
+    {
+      "a": "door-428",
+      "b": "w4-0",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 12
+    },
+    {
+      "a": "415",
+      "b": "door-415",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c4-3",
+      "b": "c4-j550.25",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 11.25
+    },
+    {
+      "a": "c4-j550.25",
+      "b": "c4-4",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 59.75
+    },
+    {
+      "a": "door-415",
+      "b": "c4-j550.25",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "volkova-office-4",
+      "b": "door-volkova-office-4",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 41
+    },
+    {
+      "a": "c4-j831.5",
+      "b": "c4-8",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 3.5
+    },
+    {
+      "a": "door-volkova-office-4",
+      "b": "c4-j831.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "420",
+      "b": "door-420",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c4-2",
+      "b": "c4-j535",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 6
+    },
+    {
+      "a": "c4-j535",
+      "b": "c4-3",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 4
+    },
+    {
+      "a": "door-420",
+      "b": "c4-j535",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "418",
+      "b": "door-418",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c4-4",
+      "b": "c4-j611",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 1
+    },
+    {
+      "a": "c4-j611",
+      "b": "c4-5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 47
+    },
+    {
+      "a": "door-418",
+      "b": "c4-j611",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "416",
+      "b": "door-416",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c4-5",
+      "b": "c4-j687",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 29
+    },
+    {
+      "a": "c4-j687",
+      "b": "c4-6",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 1
+    },
+    {
+      "a": "door-416",
+      "b": "c4-j687",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "414",
+      "b": "door-414",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c4-7",
+      "b": "c4-j763",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 5
+    },
+    {
+      "a": "c4-j763",
+      "b": "c4-j831.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 68.5
+    },
+    {
+      "a": "door-414",
+      "b": "c4-j763",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "412",
+      "b": "door-412",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c4-8",
+      "b": "c4-j839",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 4
+    },
+    {
+      "a": "c4-j839",
+      "b": "c4-9",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 61
+    },
+    {
+      "a": "door-412",
+      "b": "c4-j839",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "403",
+      "b": "door-403",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c4-18",
+      "b": "c4-j1407",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 10
+    },
+    {
+      "a": "c4-j1407",
+      "b": "c4-19",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 13
+    },
+    {
+      "a": "door-403",
+      "b": "c4-j1407",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "402",
+      "b": "door-402",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c4-19",
+      "b": "c4-j1479",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 59
+    },
+    {
+      "a": "c4-j1479",
+      "b": "c4-20",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "door-402",
+      "b": "c4-j1479",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "c4-21",
+      "b": "c4-j1538",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 23
+    },
+    {
+      "a": "sE4",
+      "b": "c4-j1538",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 61
+    },
+    {
+      "a": "530",
+      "b": "door-530",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 51.5
+    },
+    {
+      "a": "door-530",
+      "b": "w5-0",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 12
+    },
+    {
+      "a": "517",
+      "b": "door-517",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c5-3",
+      "b": "c5-j540",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 24
+    },
+    {
+      "a": "door-517",
+      "b": "c5-j540",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "515",
+      "b": "door-515",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c5-j540",
+      "b": "c5-j602",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 62
+    },
+    {
+      "a": "c5-j602",
+      "b": "c5-4",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 40
+    },
+    {
+      "a": "door-515",
+      "b": "c5-j602",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "513",
+      "b": "door-513",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c5-4",
+      "b": "c5-j664",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 22
+    },
+    {
+      "a": "c5-j664",
+      "b": "c5-5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 82
+    },
+    {
+      "a": "door-513",
+      "b": "c5-j664",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "512",
+      "b": "door-512",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "door-512",
+      "b": "c5-12",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "510",
+      "b": "door-510",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c5-13",
+      "b": "c5-j1229",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 55
+    },
+    {
+      "a": "c5-j1229",
+      "b": "c5-14",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 11
+    },
+    {
+      "a": "door-510",
+      "b": "c5-j1229",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "508",
+      "b": "door-508",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c5-15",
+      "b": "c5-j1293",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 47
+    },
+    {
+      "a": "c5-j1293",
+      "b": "c5-16",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 24
+    },
+    {
+      "a": "door-508",
+      "b": "c5-j1293",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "506",
+      "b": "door-506",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c5-17",
+      "b": "c5-j1357",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 37
+    },
+    {
+      "a": "c5-j1357",
+      "b": "c5-18",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 44
+    },
+    {
+      "a": "door-506",
+      "b": "c5-j1357",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "504",
+      "b": "door-504",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c5-19",
+      "b": "c5-j1421",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 16
+    },
+    {
+      "a": "c5-j1421",
+      "b": "c5-20",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 39
+    },
+    {
+      "a": "door-504",
+      "b": "c5-j1421",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "502",
+      "b": "door-502",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c5-20",
+      "b": "c5-j1485",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "c5-j1485",
+      "b": "c5-21",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 30
+    },
+    {
+      "a": "door-502",
+      "b": "c5-j1485",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "sE5",
+      "b": "c5-22",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 61
+    },
+    {
+      "a": "626",
+      "b": "door-626",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 51
+    },
+    {
+      "a": "door-626",
+      "b": "w6-0",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 12
+    },
+    {
+      "a": "613",
+      "b": "door-613",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c6-2",
+      "b": "c6-j513.75",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 18.75
+    },
+    {
+      "a": "c6-j513.75",
+      "b": "c6-3",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 62.25
+    },
+    {
+      "a": "door-613",
+      "b": "c6-j513.75",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "610",
+      "b": "door-610",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c6-12",
+      "b": "c6-j1170",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 2
+    },
+    {
+      "a": "c6-j1170",
+      "b": "c6-13",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 2
+    },
+    {
+      "a": "door-610",
+      "b": "c6-j1170",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "608",
+      "b": "door-608",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c6-15",
+      "b": "c6-j1244",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 2
+    },
+    {
+      "a": "door-608",
+      "b": "c6-j1244",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "606",
+      "b": "door-606",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c6-j1244",
+      "b": "c6-j1318",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 74
+    },
+    {
+      "a": "c6-j1318",
+      "b": "c6-16",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 5
+    },
+    {
+      "a": "door-606",
+      "b": "c6-j1318",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "604",
+      "b": "door-604",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c6-16",
+      "b": "c6-j1392",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 69
+    },
+    {
+      "a": "c6-j1392",
+      "b": "c6-17",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 18
+    },
+    {
+      "a": "door-604",
+      "b": "c6-j1392",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "602",
+      "b": "door-602",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c6-17",
+      "b": "c6-j1466",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 56
+    },
+    {
+      "a": "c6-j1466",
+      "b": "c6-18",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 49
+    },
+    {
+      "a": "door-602",
+      "b": "c6-j1466",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "c6-19",
+      "b": "c6-j1539",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 9
+    },
+    {
+      "a": "sE6",
+      "b": "c6-j1539",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 61
+    },
+    {
+      "a": "734",
+      "b": "door-734",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 37.5
+    },
+    {
+      "a": "door-734",
+      "b": "w7-0",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 4
+    },
+    {
+      "a": "715",
+      "b": "door-715",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "door-715",
+      "b": "c7-j500.25",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 26
+    },
+    {
+      "a": "720",
+      "b": "door-720",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c7-3",
+      "b": "c7-j481.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 2.5
+    },
+    {
+      "a": "c7-j481.5",
+      "b": "c7-j500.25",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 18.75
+    },
+    {
+      "a": "door-720",
+      "b": "c7-j481.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "718",
+      "b": "door-718",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c7-j500.25",
+      "b": "c7-j555.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 55.25
+    },
+    {
+      "a": "c7-j555.5",
+      "b": "c7-4",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 36.5
+    },
+    {
+      "a": "door-718",
+      "b": "c7-j555.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "716",
+      "b": "door-716",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c7-5",
+      "b": "c7-j629.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 12.5
+    },
+    {
+      "a": "c7-j629.5",
+      "b": "c7-6",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 83.5
+    },
+    {
+      "a": "door-716",
+      "b": "c7-j629.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "702",
+      "b": "door-702",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 33
+    },
+    {
+      "a": "c7-21",
+      "b": "c7-j1492.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 6.5
+    },
+    {
+      "a": "c7-j1492.5",
+      "b": "c7-22",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 22.5
+    },
+    {
+      "a": "door-702",
+      "b": "c7-j1492.5",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 25
+    },
+    {
+      "a": "c7-22",
+      "b": "c7-j1546",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 31
+    },
+    {
+      "a": "c7-j1546",
+      "b": "c7-23",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 13
+    },
+    {
+      "a": "sE7",
+      "b": "c7-j1546",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 61
+    },
+    {
+      "a": "728",
+      "b": "door-728",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 36
+    },
+    {
+      "a": "w7-2",
+      "b": "w7-j699.125",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 36.875
+    },
+    {
+      "a": "w7-j699.125",
+      "b": "w7-3",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 5.75
+    },
+    {
+      "a": "door-728",
+      "b": "w7-j699.125",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 22
+    },
+    {
+      "a": "w7-5",
+      "b": "w7-j756",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 6
+    },
+    {
+      "a": "w7-j756",
+      "b": "w7-6",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 42
+    },
+    {
+      "a": "sW7",
+      "b": "w7-j756",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 50
+    },
+    {
+      "a": "w7-7",
+      "b": "w7-j874",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 60.485000000000014
+    },
+    {
+      "a": "w7-j874",
+      "b": "w7-8",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 43
+    },
+    {
+      "a": "w7-j874",
+      "b": "door-724",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 20
+    },
+    {
+      "a": "724",
+      "b": "door-724",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 36
+    },
+    {
+      "a": "w7-8",
+      "b": "w7-j920",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 3
+    },
+    {
+      "a": "w7-j920",
+      "b": "door-722",
+      "kind": "corridor",
+      "status": "inferred-from-visible-plan",
+      "weight": 20
+    },
+    {
+      "a": "722",
+      "b": "door-722",
+      "kind": "door",
+      "status": "door-needs-survey",
+      "weight": 36
     }
   ],
   "pendingRooms": [
@@ -15248,49 +17750,14 @@ window.BUILDING = {
       "reason": "Номер есть в прежнем официальном перечне, но положение не читается на скриншоте. Исключён из маршрутов."
     },
     {
-      "id": "220",
-      "floor": 2,
-      "reason": "Номер есть в прежнем официальном перечне, но положение не читается на скриншоте. Исключён из маршрутов."
-    },
-    {
-      "id": "315",
-      "floor": 3,
-      "reason": "Номер есть в прежнем официальном перечне, но положение не читается на скриншоте. Исключён из маршрутов."
-    },
-    {
-      "id": "402",
-      "floor": 4,
-      "reason": "Номер есть в прежнем официальном перечне, но положение не читается на скриншоте. Исключён из маршрутов."
-    },
-    {
       "id": "405",
       "floor": 4,
-      "reason": "Номер есть в прежнем официальном перечне, но положение не читается на скриншоте. Исключён из маршрутов."
-    },
-    {
-      "id": "418",
-      "floor": 4,
-      "reason": "Номер есть в прежнем официальном перечне, но положение не читается на скриншоте. Исключён из маршрутов."
-    },
-    {
-      "id": "515",
-      "floor": 5,
-      "reason": "Номер есть в прежнем официальном перечне, но положение не читается на скриншоте. Исключён из маршрутов."
-    },
-    {
-      "id": "612",
-      "floor": 6,
       "reason": "Номер есть в прежнем официальном перечне, но положение не читается на скриншоте. Исключён из маршрутов."
     },
     {
       "id": "618",
       "floor": 6,
       "reason": "Номер есть в прежнем официальном перечне, но положение не читается на скриншоте. Исключён из маршрутов."
-    },
-    {
-      "id": "001",
-      "floor": 1,
-      "reason": "Студенческий офис указан в карточке 2ГИС, но положение 001 не видно на предоставленной подложке. Нельзя подменять его кабинетом 007."
     }
   ],
   "sources": [
