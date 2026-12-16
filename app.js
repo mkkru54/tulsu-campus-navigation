@@ -4,8 +4,6 @@ let floor=1,route=null,scale=1,showGraph=false;
 const places=building.nodes.filter(n=>['room','poi'].includes(n.kind));
 const normalize=v=>v.trim().toLowerCase().replace(/^9[-–\s]/,'').replace(/(\d)a$/,'$1а');
 for(const n of places){const o=document.createElement('option');o.value=n.kind==='room'?n.id:n.label;o.label=`${n.label} · ${n.floor} этаж`;$('places').append(o);}
-for(const s of building.sources){const p=document.createElement('p'),a=document.createElement('a');a.href=s.url;a.textContent=s.label;a.target='_blank';a.rel='noopener';p.append(a,document.createTextNode(' — '+s.supports));$('sources').append(p);}
-const pending=document.createElement('ul');for(const n of building.pendingRooms){const li=document.createElement('li');li.textContent=(n.id?`9-${n.id}: `:`${n.floor} этаж: `)+n.reason;pending.append(li);}$('sources').append(pending);
 function svg(tag,attrs={},text){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text)e.textContent=text;return e;}
 function render(){
  $('floor-title').textContent=floor+' этаж';$('floors').replaceChildren();
